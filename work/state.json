@@ -1,8 +1,10 @@
 {
   "LAB01": {
+    "evidence": "evidence/LAB01.md",
     "owner": "codex",
     "since": "2026-12-20T00:52:46+00:00",
-    "status": "active",
+    "status": "review",
+    "submitted": "2026-12-20T01:54:58+00:00",
     "ticket": "1da7fd1425c94a7d"
   },
   "SKY01": {
