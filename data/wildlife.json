@@ -1,0 +1,218 @@
+[
+  {
+    "id": "W01",
+    "name": "glasswing bee",
+    "kind": "insect",
+    "where": "clover",
+    "time": "Bud noon",
+    "tell": "double glint",
+    "response": "two adjacent blossoms"
+  },
+  {
+    "id": "W02",
+    "name": "thimble moth",
+    "kind": "insect",
+    "where": "aster",
+    "time": "Russet dusk",
+    "tell": "violet dust",
+    "response": "dim lamps"
+  },
+  {
+    "id": "W03",
+    "name": "oar beetle",
+    "kind": "insect",
+    "where": "wet rocks",
+    "time": "Highsun noon",
+    "tell": "paired ripples",
+    "response": "still water"
+  },
+  {
+    "id": "W04",
+    "name": "reed singer",
+    "kind": "insect",
+    "where": "reeds",
+    "time": "Highsun dusk",
+    "tell": "three chirps",
+    "response": "let bank grow"
+  },
+  {
+    "id": "W05",
+    "name": "snow flea",
+    "kind": "insect",
+    "where": "moss",
+    "time": "Rime dawn",
+    "tell": "dark arcs",
+    "response": "snow patch"
+  },
+  {
+    "id": "W06",
+    "name": "paper skipper",
+    "kind": "insect",
+    "where": "flax",
+    "time": "Bud dawn",
+    "tell": "folded wing",
+    "response": "avoid harvest one day"
+  },
+  {
+    "id": "W07",
+    "name": "hush hare",
+    "kind": "mammal",
+    "where": "hedge",
+    "time": "all dawn",
+    "tell": "split tracks",
+    "response": "stand still"
+  },
+  {
+    "id": "W08",
+    "name": "dusk mink",
+    "kind": "mammal",
+    "where": "pier",
+    "time": "Russet dusk",
+    "tell": "wet prints",
+    "response": "quiet dock"
+  },
+  {
+    "id": "W09",
+    "name": "bell owl",
+    "kind": "bird",
+    "where": "tower",
+    "time": "Rime night",
+    "tell": "low fifth",
+    "response": "leave nest"
+  },
+  {
+    "id": "W10",
+    "name": "coin rail",
+    "kind": "bird",
+    "where": "reeds",
+    "time": "Bud noon",
+    "tell": "reed flick",
+    "response": "unbroken hedge"
+  },
+  {
+    "id": "W11",
+    "name": "crown newt",
+    "kind": "amphibian",
+    "where": "sluice",
+    "time": "all rain",
+    "tell": "orange crest",
+    "response": "open bypass"
+  },
+  {
+    "id": "W12",
+    "name": "silt frog",
+    "kind": "amphibian",
+    "where": "pond",
+    "time": "Highsun dusk",
+    "tell": "cheek pulse",
+    "response": "shade pond"
+  },
+  {
+    "id": "W13",
+    "name": "tinfin",
+    "kind": "fish",
+    "where": "bank",
+    "time": "all daylight",
+    "tell": "small rings",
+    "response": "slow drift"
+  },
+  {
+    "id": "W14",
+    "name": "blue dace",
+    "kind": "fish",
+    "where": "mill",
+    "time": "Bud flood",
+    "tell": "straight dart",
+    "response": "short line"
+  },
+  {
+    "id": "W15",
+    "name": "veil eel",
+    "kind": "fish",
+    "where": "pier",
+    "time": "all night",
+    "tell": "ribbon wake",
+    "response": "trap"
+  },
+  {
+    "id": "W16",
+    "name": "pollen carp",
+    "kind": "fish",
+    "where": "pond",
+    "time": "Bud noon",
+    "tell": "gold loop",
+    "response": "petal bait"
+  },
+  {
+    "id": "W17",
+    "name": "ember perch",
+    "kind": "fish",
+    "where": "mill",
+    "time": "Russet ebb",
+    "tell": "short dash",
+    "response": "pause line"
+  },
+  {
+    "id": "W18",
+    "name": "glass skate",
+    "kind": "fish",
+    "where": "fleet",
+    "time": "Rime dawn",
+    "tell": "diamond flash",
+    "response": "deep drift"
+  },
+  {
+    "id": "W19",
+    "name": "marsh loach",
+    "kind": "fish",
+    "where": "yard",
+    "time": "all rain",
+    "tell": "mud burst",
+    "response": "basket"
+  },
+  {
+    "id": "W20",
+    "name": "gale pike",
+    "kind": "fish",
+    "where": "steps",
+    "time": "Highsun flood",
+    "tell": "zigzag",
+    "response": "sturdy line"
+  },
+  {
+    "id": "W21",
+    "name": "moon sole",
+    "kind": "fish",
+    "where": "steps",
+    "time": "all night",
+    "tell": "sand fan",
+    "response": "bottom float"
+  },
+  {
+    "id": "W22",
+    "name": "leaf ray",
+    "kind": "fish",
+    "where": "fleet",
+    "time": "Russet noon",
+    "tell": "leaf turn",
+    "response": "wide net"
+  },
+  {
+    "id": "W23",
+    "name": "rime smelt",
+    "kind": "fish",
+    "where": "pond",
+    "time": "Rime noon",
+    "tell": "ice knock",
+    "response": "warm lure"
+  },
+  {
+    "id": "W24",
+    "name": "silver pilgrim",
+    "kind": "fish",
+    "where": "gate",
+    "time": "all ebb",
+    "tell": "three wakes",
+    "response": "open migration lane"
+  }
+]

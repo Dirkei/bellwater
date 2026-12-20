@@ -1,0 +1,386 @@
+[
+  {
+    "id": "R01",
+    "tier": "T0",
+    "product": "rope",
+    "inputs": "reed 3",
+    "hours": 1,
+    "purpose": "Tie stakes"
+  },
+  {
+    "id": "R02",
+    "tier": "T0",
+    "product": "mulch",
+    "inputs": "leaf 3",
+    "hours": 1,
+    "purpose": "Hold water one extra dawn"
+  },
+  {
+    "id": "R03",
+    "tier": "T0",
+    "product": "soup",
+    "inputs": "sunroot 2",
+    "hours": 1,
+    "purpose": "Restore 20 vigor"
+  },
+  {
+    "id": "R04",
+    "tier": "T0",
+    "product": "stake",
+    "inputs": "wood 2",
+    "hours": 1,
+    "purpose": "Support peas"
+  },
+  {
+    "id": "R05",
+    "tier": "T1",
+    "product": "basket",
+    "inputs": "rope 2,reed 4",
+    "hours": 2,
+    "purpose": "Carry four more stacks"
+  },
+  {
+    "id": "R06",
+    "tier": "T1",
+    "product": "trap",
+    "inputs": "rope 2,wood 4",
+    "hours": 4,
+    "purpose": "One passive catch per dawn"
+  },
+  {
+    "id": "R07",
+    "tier": "T1",
+    "product": "filter",
+    "inputs": "reed 4,stone 2",
+    "hours": 2,
+    "purpose": "Clear one salt unit"
+  },
+  {
+    "id": "R08",
+    "tier": "T1",
+    "product": "tea",
+    "inputs": "mint 2",
+    "hours": 1,
+    "purpose": "Reduce next three tool costs by one"
+  },
+  {
+    "id": "R09",
+    "tier": "T2",
+    "product": "wrap",
+    "inputs": "wax 1,reed 2",
+    "hours": 2,
+    "purpose": "Protect a scion"
+  },
+  {
+    "id": "R10",
+    "tier": "T2",
+    "product": "hive",
+    "inputs": "wood 8,wax 2",
+    "hours": 6,
+    "purpose": "Gather wax near blossoms"
+  },
+  {
+    "id": "R11",
+    "tier": "T2",
+    "product": "jam",
+    "inputs": "pear 2",
+    "hours": 3,
+    "purpose": "Supper dessert"
+  },
+  {
+    "id": "R12",
+    "tier": "T2",
+    "product": "torch",
+    "inputs": "wax 1,wood 1",
+    "hours": 1,
+    "purpose": "Light a survey"
+  },
+  {
+    "id": "R13",
+    "tier": "T3",
+    "product": "tile",
+    "inputs": "clay 3",
+    "hours": 2,
+    "purpose": "Line a channel"
+  },
+  {
+    "id": "R14",
+    "tier": "T3",
+    "product": "fork",
+    "inputs": "tile 2,rope 1",
+    "hours": 3,
+    "purpose": "Divide flow"
+  },
+  {
+    "id": "R15",
+    "tier": "T3",
+    "product": "cistern",
+    "inputs": "stone 8,tile 4",
+    "hours": 8,
+    "purpose": "Store twelve units"
+  },
+  {
+    "id": "R16",
+    "tier": "T3",
+    "product": "spray",
+    "inputs": "tin 2,tile 2",
+    "hours": 5,
+    "purpose": "Water four neighbors"
+  },
+  {
+    "id": "R17",
+    "tier": "T4",
+    "product": "glass",
+    "inputs": "sand 3",
+    "hours": 4,
+    "purpose": "Make optical parts"
+  },
+  {
+    "id": "R18",
+    "tier": "T4",
+    "product": "cloche",
+    "inputs": "glass 2,wood 1",
+    "hours": 3,
+    "purpose": "Carry a crop into next season"
+  },
+  {
+    "id": "R19",
+    "tier": "T4",
+    "product": "brick",
+    "inputs": "clay 4,stone 1",
+    "hours": 4,
+    "purpose": "Insulate barn"
+  },
+  {
+    "id": "R20",
+    "tier": "T4",
+    "product": "ink",
+    "inputs": "berry 3",
+    "hours": 2,
+    "purpose": "Print charts"
+  },
+  {
+    "id": "R21",
+    "tier": "T5",
+    "product": "float",
+    "inputs": "rope 3,wood 6",
+    "hours": 4,
+    "purpose": "Keep one bed afloat"
+  },
+  {
+    "id": "R22",
+    "tier": "T5",
+    "product": "punt",
+    "inputs": "float 2,wax 3",
+    "hours": 12,
+    "purpose": "Explore shallows"
+  },
+  {
+    "id": "R23",
+    "tier": "T5",
+    "product": "coolbox",
+    "inputs": "basket 1,tile 3",
+    "hours": 4,
+    "purpose": "Carry extra meals"
+  },
+  {
+    "id": "R24",
+    "tier": "T5",
+    "product": "net",
+    "inputs": "rope 4,tin 1",
+    "hours": 3,
+    "purpose": "Observe shoals"
+  },
+  {
+    "id": "R25",
+    "tier": "T6",
+    "product": "chart",
+    "inputs": "ink 1,reed 3",
+    "hours": 2,
+    "purpose": "Mark shortcut"
+  },
+  {
+    "id": "R26",
+    "tier": "T6",
+    "product": "stamp",
+    "inputs": "ink 1,wood 2",
+    "hours": 2,
+    "purpose": "Preserve a rubbing"
+  },
+  {
+    "id": "R27",
+    "tier": "T6",
+    "product": "lens",
+    "inputs": "glass 2,tin 1",
+    "hours": 4,
+    "purpose": "Read distant signs"
+  },
+  {
+    "id": "R28",
+    "tier": "T6",
+    "product": "atlas",
+    "inputs": "chart 3,rope 1",
+    "hours": 6,
+    "purpose": "Share map marks"
+  },
+  {
+    "id": "R29",
+    "tier": "T7",
+    "product": "gear",
+    "inputs": "tin 3",
+    "hours": 4,
+    "purpose": "Drive a machine"
+  },
+  {
+    "id": "R30",
+    "tier": "T7",
+    "product": "pump",
+    "inputs": "gear 2,filter 2",
+    "hours": 8,
+    "purpose": "Lift six units at dawn"
+  },
+  {
+    "id": "R31",
+    "tier": "T7",
+    "product": "shield",
+    "inputs": "gear 1,wood 4",
+    "hours": 5,
+    "purpose": "Deflect spray"
+  },
+  {
+    "id": "R32",
+    "tier": "T7",
+    "product": "lure",
+    "inputs": "lens 1,tin 1",
+    "hours": 2,
+    "purpose": "Calm a lantern"
+  },
+  {
+    "id": "R33",
+    "tier": "T8",
+    "product": "sail",
+    "inputs": "rope 6,wax 2",
+    "hours": 8,
+    "purpose": "Shorten crossing"
+  },
+  {
+    "id": "R34",
+    "tier": "T8",
+    "product": "curtain",
+    "inputs": "sail 1,salt 3",
+    "hours": 4,
+    "purpose": "Shield a bed row"
+  },
+  {
+    "id": "R35",
+    "tier": "T8",
+    "product": "wick",
+    "inputs": "rope 1,salt 1",
+    "hours": 2,
+    "purpose": "Fog beacon"
+  },
+  {
+    "id": "R36",
+    "tier": "T8",
+    "product": "awning",
+    "inputs": "sail 1,stake 4",
+    "hours": 6,
+    "purpose": "Open rain stall"
+  },
+  {
+    "id": "R37",
+    "tier": "T9",
+    "product": "timer",
+    "inputs": "gear 2,glass 2",
+    "hours": 6,
+    "purpose": "Run a timed gate"
+  },
+  {
+    "id": "R38",
+    "tier": "T9",
+    "product": "valve",
+    "inputs": "timer 1,fork 1",
+    "hours": 8,
+    "purpose": "Route to driest bed"
+  },
+  {
+    "id": "R39",
+    "tier": "T9",
+    "product": "gauge",
+    "inputs": "tile 2,lens 1",
+    "hours": 4,
+    "purpose": "Show water debt"
+  },
+  {
+    "id": "R40",
+    "tier": "T9",
+    "product": "buffer",
+    "inputs": "cistern 1,filter 3",
+    "hours": 6,
+    "purpose": "Catch overflow"
+  },
+  {
+    "id": "R41",
+    "tier": "T10",
+    "product": "chime",
+    "inputs": "tin 5,rope 1",
+    "hours": 5,
+    "purpose": "Mark a flood"
+  },
+  {
+    "id": "R42",
+    "tier": "T10",
+    "product": "relay",
+    "inputs": "chime 2,glass 1",
+    "hours": 8,
+    "purpose": "Extend signal"
+  },
+  {
+    "id": "R43",
+    "tier": "T10",
+    "product": "rail",
+    "inputs": "chime 1,wood 3",
+    "hours": 4,
+    "purpose": "Transmit pulse"
+  },
+  {
+    "id": "R44",
+    "tier": "T10",
+    "product": "beacon",
+    "inputs": "wick 1,lens 2",
+    "hours": 5,
+    "purpose": "Illuminate signal"
+  },
+  {
+    "id": "R45",
+    "tier": "T11",
+    "product": "dock",
+    "inputs": "float 4,stake 6",
+    "hours": 16,
+    "purpose": "Host garden boats"
+  },
+  {
+    "id": "R46",
+    "tier": "T11",
+    "product": "mooring",
+    "inputs": "dock 1,rope 4",
+    "hours": 8,
+    "purpose": "Choose winter berth"
+  },
+  {
+    "id": "R47",
+    "tier": "T11",
+    "product": "archive",
+    "inputs": "atlas 2,glass 3",
+    "hours": 12,
+    "purpose": "Store garden layout"
+  },
+  {
+    "id": "R48",
+    "tier": "T11",
+    "product": "keel",
+    "inputs": "sail 1,gear 3,beacon 1",
+    "hours": 16,
+    "purpose": "Tow a district project"
+  }
+]

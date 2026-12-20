@@ -1,0 +1,13 @@
+.local/
+.env*
+*.pem
+*.key
+*.log
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+**/credentials*
+**/.spawn/
+*.tmp

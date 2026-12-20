@@ -1,0 +1,242 @@
+[
+  {
+    "id": "P01",
+    "name": "sunroot",
+    "season": "all",
+    "seed": 8,
+    "days": 2,
+    "repeat": 0,
+    "sale": 19,
+    "use": "crew meal"
+  },
+  {
+    "id": "P02",
+    "name": "cloud pea",
+    "season": "Bud",
+    "seed": 24,
+    "days": 5,
+    "repeat": 3,
+    "sale": 18,
+    "use": "trellis"
+  },
+  {
+    "id": "P03",
+    "name": "green flax",
+    "season": "Bud",
+    "seed": 12,
+    "days": 4,
+    "repeat": 0,
+    "sale": 32,
+    "use": "fiber"
+  },
+  {
+    "id": "P04",
+    "name": "kite clover",
+    "season": "Bud",
+    "seed": 9,
+    "days": 3,
+    "repeat": 2,
+    "sale": 7,
+    "use": "fodder"
+  },
+  {
+    "id": "P05",
+    "name": "sail tulip",
+    "season": "Bud",
+    "seed": 31,
+    "days": 7,
+    "repeat": 0,
+    "sale": 90,
+    "use": "dye"
+  },
+  {
+    "id": "P06",
+    "name": "pearl leek",
+    "season": "Bud",
+    "seed": 14,
+    "days": 5,
+    "repeat": 0,
+    "sale": 45,
+    "use": "broth"
+  },
+  {
+    "id": "P07",
+    "name": "bell melon",
+    "season": "Highsun",
+    "seed": 51,
+    "days": 9,
+    "repeat": 0,
+    "sale": 145,
+    "use": "cooler"
+  },
+  {
+    "id": "P08",
+    "name": "sun fennel",
+    "season": "Highsun",
+    "seed": 18,
+    "days": 5,
+    "repeat": 3,
+    "sale": 15,
+    "use": "fish spice"
+  },
+  {
+    "id": "P09",
+    "name": "fire millet",
+    "season": "Highsun",
+    "seed": 17,
+    "days": 5,
+    "repeat": 0,
+    "sale": 52,
+    "use": "seed cake"
+  },
+  {
+    "id": "P10",
+    "name": "brass bean",
+    "season": "Highsun",
+    "seed": 34,
+    "days": 7,
+    "repeat": 2,
+    "sale": 17,
+    "use": "braise"
+  },
+  {
+    "id": "P11",
+    "name": "ink berry",
+    "season": "Highsun",
+    "seed": 26,
+    "days": 6,
+    "repeat": 4,
+    "sale": 26,
+    "use": "charts"
+  },
+  {
+    "id": "P12",
+    "name": "paddle squash",
+    "season": "Russet",
+    "seed": 43,
+    "days": 8,
+    "repeat": 0,
+    "sale": 137,
+    "use": "winter stock"
+  },
+  {
+    "id": "P13",
+    "name": "copper beet",
+    "season": "Russet",
+    "seed": 15,
+    "days": 4,
+    "repeat": 0,
+    "sale": 38,
+    "use": "syrup"
+  },
+  {
+    "id": "P14",
+    "name": "wax gourd",
+    "season": "Russet",
+    "seed": 28,
+    "days": 6,
+    "repeat": 0,
+    "sale": 82,
+    "use": "varnish"
+  },
+  {
+    "id": "P15",
+    "name": "crow rye",
+    "season": "Russet",
+    "seed": 19,
+    "days": 5,
+    "repeat": 0,
+    "sale": 55,
+    "use": "flour"
+  },
+  {
+    "id": "P16",
+    "name": "lantern aster",
+    "season": "Russet",
+    "seed": 36,
+    "days": 7,
+    "repeat": 4,
+    "sale": 40,
+    "use": "lamps"
+  },
+  {
+    "id": "P17",
+    "name": "ice mint",
+    "season": "Rime",
+    "seed": 12,
+    "days": 4,
+    "repeat": 3,
+    "sale": 10,
+    "use": "tea"
+  },
+  {
+    "id": "P18",
+    "name": "chalk radish",
+    "season": "Rime",
+    "seed": 18,
+    "days": 5,
+    "repeat": 0,
+    "sale": 58,
+    "use": "pickle"
+  },
+  {
+    "id": "P19",
+    "name": "snow kale",
+    "season": "Rime",
+    "seed": 21,
+    "days": 6,
+    "repeat": 4,
+    "sale": 24,
+    "use": "supper"
+  },
+  {
+    "id": "P20",
+    "name": "window garlic",
+    "season": "Rime",
+    "seed": 30,
+    "days": 8,
+    "repeat": 0,
+    "sale": 112,
+    "use": "stew"
+  },
+  {
+    "id": "P21",
+    "name": "star moss",
+    "season": "Rime",
+    "seed": 16,
+    "days": 5,
+    "repeat": 0,
+    "sale": 47,
+    "use": "compost"
+  },
+  {
+    "id": "P22",
+    "name": "quay pear",
+    "season": "tree",
+    "seed": 180,
+    "days": 14,
+    "repeat": 4,
+    "sale": 40,
+    "use": "juice"
+  },
+  {
+    "id": "P23",
+    "name": "sour apple",
+    "season": "tree",
+    "seed": 260,
+    "days": 18,
+    "repeat": 5,
+    "sale": 60,
+    "use": "jam"
+  },
+  {
+    "id": "P24",
+    "name": "mast plum",
+    "season": "tree",
+    "seed": 330,
+    "days": 20,
+    "repeat": 6,
+    "sale": 85,
+    "use": "pickle"
+  }
+]

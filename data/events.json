@@ -1,0 +1,74 @@
+[
+  {
+    "id": "V01",
+    "day": 6,
+    "name": "First Thread",
+    "place": "Reed Yard",
+    "activity": "Knot a length onto the ferry line",
+    "change": "Flags show the first year's contributors",
+    "fallback": "Tie at home"
+  },
+  {
+    "id": "V02",
+    "day": 19,
+    "name": "Bloom Census",
+    "place": "Crown",
+    "activity": "Count insects in pairs",
+    "change": "Uncounted corners get wild beds",
+    "fallback": "Window observation"
+  },
+  {
+    "id": "V03",
+    "day": 32,
+    "name": "Long Table",
+    "place": "Square",
+    "activity": "Supply three colors of food",
+    "change": "A menu remains posted",
+    "fallback": "Covered oven"
+  },
+  {
+    "id": "V04",
+    "day": 45,
+    "name": "Sunwheel Regatta",
+    "place": "Mill",
+    "activity": "Build miniature water wheels",
+    "change": "Winner designs crest",
+    "fallback": "Indoor flume"
+  },
+  {
+    "id": "V05",
+    "day": 56,
+    "name": "Last Light Sale",
+    "place": "Square",
+    "activity": "Trade repaired objects by story",
+    "change": "Shops exhibit repaired goods",
+    "fallback": "Hall stalls"
+  },
+  {
+    "id": "V06",
+    "day": 68,
+    "name": "Listening Night",
+    "place": "Bank",
+    "activity": "Follow floating seed lights in silence",
+    "change": "Learn the missing alarm note",
+    "fallback": "Vibration rail"
+  },
+  {
+    "id": "V07",
+    "day": 80,
+    "name": "Warm Roofs",
+    "place": "Bank",
+    "activity": "Fit blankets on animal shelters",
+    "change": "Awning colors persist",
+    "fallback": "Sew from bed"
+  },
+  {
+    "id": "V08",
+    "day": 94,
+    "name": "Names in Ice",
+    "place": "Steps",
+    "activity": "Light one window per recorded name",
+    "change": "Annual map gains a layer",
+    "fallback": "Hall lanterns"
+  }
+]

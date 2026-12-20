@@ -1,0 +1,110 @@
+[
+  {
+    "id": "T0",
+    "chapter": "C01",
+    "station": "Palm bench",
+    "materials": "free",
+    "practice": "Feed the boat crew",
+    "benefit": "Basic field kit",
+    "manual": "Borrow any starter tool"
+  },
+  {
+    "id": "T1",
+    "chapter": "C02",
+    "station": "Plaiting rack",
+    "materials": "reed 6,wood 4",
+    "practice": "Knot a line with Nell",
+    "benefit": "Carry and trap",
+    "manual": "Hand basket from quay"
+  },
+  {
+    "id": "T2",
+    "chapter": "C03",
+    "station": "Wax table",
+    "materials": "wood 10,wax 2",
+    "practice": "Seal a graft with Lio",
+    "benefit": "Protect young trees",
+    "manual": "Nursery adopts scions"
+  },
+  {
+    "id": "T3",
+    "chapter": "C04",
+    "station": "Splitter",
+    "materials": "stone 4,rope 2",
+    "practice": "Run a pump shift",
+    "benefit": "Two-way irrigation",
+    "manual": "Hand water every bed"
+  },
+  {
+    "id": "T4",
+    "chapter": "C05",
+    "station": "Blue kiln",
+    "materials": "clay 12,stone 8",
+    "practice": "Fire a test shard",
+    "benefit": "Heat and winter shelter",
+    "manual": "Gallery loan kiln"
+  },
+  {
+    "id": "T5",
+    "chapter": "C06",
+    "station": "Raft bench",
+    "materials": "wood 20,rope 6,wax 4",
+    "practice": "Float a storm basket",
+    "benefit": "Portable gardens",
+    "manual": "Fleet ferry service"
+  },
+  {
+    "id": "T6",
+    "chapter": "C07",
+    "station": "Chart press",
+    "materials": "tile 8,ink 4,wood 12",
+    "practice": "Index two names",
+    "benefit": "Plan shared routes",
+    "manual": "Public map overlay"
+  },
+  {
+    "id": "T7",
+    "chapter": "C08",
+    "station": "Tide lathe",
+    "materials": "tin 10,stone 8,filter 2",
+    "practice": "Purge a sample jar",
+    "benefit": "Timed pumps",
+    "manual": "Guided dive"
+  },
+  {
+    "id": "T8",
+    "chapter": "C09",
+    "station": "Salt loom",
+    "materials": "rope 8,glass 6,salt 6",
+    "practice": "Weave a chart edge",
+    "benefit": "Storm barriers",
+    "manual": "Sheltered landing"
+  },
+  {
+    "id": "T9",
+    "chapter": "C10",
+    "station": "Flow desk",
+    "materials": "glass 8,tile 12,ink 6",
+    "practice": "Record three allocations",
+    "benefit": "Daily schedules",
+    "manual": "Manual gate rota"
+  },
+  {
+    "id": "T10",
+    "chapter": "C11",
+    "station": "Carillon",
+    "materials": "tin 18,glass 10,rope 6",
+    "practice": "Conduct a quiet rehearsal",
+    "benefit": "District warnings",
+    "manual": "Visual flood posts"
+  },
+  {
+    "id": "T11",
+    "chapter": "C12",
+    "station": "Harbor works",
+    "materials": "tile 20,wood 36,glass 12",
+    "practice": "Welcome a household",
+    "benefit": "Legacy relocation",
+    "manual": "Free seasonal tow"
+  }
+]

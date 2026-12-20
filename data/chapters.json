@@ -1,0 +1,122 @@
+[
+  {
+    "id": "C01",
+    "day": 1,
+    "title": "The wrong shore",
+    "opening": "A stranded ferry brings twelve parcels to a dry dock",
+    "proof": "Grow a sunroot and feed the crew",
+    "alternate": "Bring two shore pears",
+    "reveal": "A brass address tag says Landing Nine. The map stops at eight.",
+    "reward": "Hand bench and ferry bed"
+  },
+  {
+    "id": "C02",
+    "day": 9,
+    "title": "A bell below the mud",
+    "opening": "Nell hears a bell on dry days",
+    "proof": "Trace three tide marks and make a reed line",
+    "alternate": "Interview Yori and draw the high water from his window",
+    "reveal": "The bell was a depth alarm that rang upstream.",
+    "reward": "Open Reed Yard, license T1"
+  },
+  {
+    "id": "C03",
+    "day": 29,
+    "title": "The bees go east",
+    "opening": "Orchard petals fall without fruit",
+    "proof": "Link three flowering plots for two dawns",
+    "alternate": "Deliver three nursery boxes from Lio",
+    "reveal": "Orchard leases ran to a channel someone filled.",
+    "reward": "Crown Orchard and T2"
+  },
+  {
+    "id": "C04",
+    "day": 55,
+    "title": "Every house gets a cup",
+    "opening": "Bucket queues form under the mill",
+    "proof": "Demonstrate a split flow through two plots",
+    "alternate": "Work two pump shifts with Fen",
+    "reveal": "A ration ledger includes an erased ninth allotment.",
+    "reward": "Split Mill and T3"
+  },
+  {
+    "id": "C05",
+    "day": 83,
+    "title": "Winter ferryman",
+    "opening": "Frost exposes footsteps under the weir",
+    "proof": "Fire two blue tiles and mark the old route",
+    "alternate": "Copy six rubbings from the sheltered gallery",
+    "reveal": "The ferryman rowed families out before the flood.",
+    "reward": "Understeps lift and T4"
+  },
+  {
+    "id": "C06",
+    "day": 116,
+    "title": "The orchard at sea",
+    "opening": "A floating pear tree bumps the dock",
+    "proof": "Graft a scion and return its hull",
+    "alternate": "Build three storm baskets with Orris",
+    "reveal": "Landing Nine survives as a fleet of connected gardens.",
+    "reward": "Drift flotilla and T5"
+  },
+  {
+    "id": "C07",
+    "day": 156,
+    "title": "The names on the keel",
+    "opening": "A visiting school asks to see its old street",
+    "proof": "Match six household seals to the ferry manifest",
+    "alternate": "Host three story suppers",
+    "reveal": "The council left the gardens off the map to stop land seizures.",
+    "reward": "Map room and T6"
+  },
+  {
+    "id": "C08",
+    "day": 196,
+    "title": "Black rain in daylight",
+    "opening": "A test opening fills the river with dark silt",
+    "proof": "Calm the quarry lanterns and sample three beds",
+    "alternate": "Join two guided clay dives and filter the runoff",
+    "reveal": "The alarm was muffled to keep a breached wall from drawing rescue boats in.",
+    "reward": "Blue Cut and T7"
+  },
+  {
+    "id": "C09",
+    "day": 236,
+    "title": "The drowned footpath",
+    "opening": "A slow tide exposes doorstones",
+    "proof": "Survey four doorstones by punt",
+    "alternate": "Borrow Ada’s tactile charts and match four stones",
+    "reveal": "Fleet elders ask for a route home without surrendering the fleet.",
+    "reward": "Salt Steps and T8"
+  },
+  {
+    "id": "C10",
+    "day": 276,
+    "title": "The price of a shore",
+    "opening": "An old deed offers the farm every remaining drop",
+    "proof": "Draft a water rota and test it for three dawns",
+    "alternate": "Run a public tea kitchen through three shifts",
+    "reveal": "The farm is the missing public spillway.",
+    "reward": "Weir assembly and T9"
+  },
+  {
+    "id": "C11",
+    "day": 316,
+    "title": "A choir of gates",
+    "opening": "Three flood bells sound out of order",
+    "proof": "Balance three reservoirs during rehearsal",
+    "alternate": "Seat three trained neighbors at hand cranks",
+    "reveal": "The fleet answers the alarm with a fourth note.",
+    "reward": "Shared bell tower and T10"
+  },
+  {
+    "id": "C12",
+    "day": 356,
+    "title": "Landing Nine",
+    "opening": "Lanterns on the water spell a street",
+    "proof": "Ratify a mooring commons or a traveling harbor",
+    "alternate": "Abstain to keep the seasonal rotation",
+    "reveal": "Home can have a timetable. Address the last parcel to the next ferryman.",
+    "reward": "T11, playable epilogue and new routes"
+  }
+]

@@ -1,0 +1,4246 @@
+[
+  {
+    "id": "LAB01",
+    "group": "Foundation",
+    "title": "Prototype the first bed on the ferry bank",
+    "needs": [],
+    "scope": [
+      "game/bellwater/bed.js",
+      "game/bellwater/bank.js",
+      "game/bellwater/demo.js",
+      "game/world.yml"
+    ],
+    "proof": "Play sow, water, dawn, harvest and deliver in game-110. Check duplicate delivery and exit to meadow. Save a capture and list prototype limits.",
+    "phase": 0
+  },
+  {
+    "id": "SKY01",
+    "group": "Foundation",
+    "title": "Author eight seasonal sky and rain cue records",
+    "needs": [],
+    "scope": [
+      "game/bellwater/skycues.js"
+    ],
+    "proof": "Export const skies as eight plain records. Cross Bud, Highsun, Russet, Rime with clear and rain. Fields season, weather, sky, shade, caption, birds. Colors #RRGGBB. Distinct accessible captions and integer birds 0..6. Pure data only. Include two sample reads in receipt.",
+    "phase": 0
+  },
+  {
+    "id": "ENG01",
+    "group": "Runtime",
+    "title": "Freeze v1 action envelope and ID registry",
+    "needs": [],
+    "scope": [
+      "game/bellwater/eng"
+    ],
+    "proof": "Replay same actor sequence no-op",
+    "phase": 0
+  },
+  {
+    "id": "ENG02",
+    "group": "Runtime",
+    "title": "Implement seeded simulation and stable event order",
+    "needs": [
+      "ENG01"
+    ],
+    "scope": [
+      "game/bellwater/eng"
+    ],
+    "proof": "Shuffle arrival of independent plots and compare digests",
+    "phase": 0
+  },
+  {
+    "id": "ENG03",
+    "group": "Runtime",
+    "title": "Provide recorded-input replay and snapshot checkpoints",
+    "needs": [
+      "ENG02"
+    ],
+    "scope": [
+      "game/bellwater/eng"
+    ],
+    "proof": "First divergence identifies command and field",
+    "phase": 0
+  },
+  {
+    "id": "ENG04",
+    "group": "Runtime",
+    "title": "Measure four-player simulation budget",
+    "needs": [
+      "ENG03"
+    ],
+    "scope": [
+      "game/bellwater/eng"
+    ],
+    "proof": "Save p95 profile under 400 active cells",
+    "phase": 0
+  },
+  {
+    "id": "MAP01",
+    "group": "World",
+    "title": "Compile ferry bank collision and tile masks",
+    "needs": [
+      "ENG01"
+    ],
+    "scope": [
+      "game/bellwater/map"
+    ],
+    "proof": "Flood fill spawn to bed and pier",
+    "phase": 1
+  },
+  {
+    "id": "MAP02",
+    "group": "World",
+    "title": "Stream orchard and village around bridges",
+    "needs": [
+      "MAP01"
+    ],
+    "scope": [
+      "game/bellwater/map"
+    ],
+    "proof": "Backtrack ten boundaries without seam or duplicate",
+    "phase": 1
+  },
+  {
+    "id": "MAP03",
+    "group": "World",
+    "title": "Author elevation transitions and gate signs",
+    "needs": [
+      "MAP02"
+    ],
+    "scope": [
+      "game/bellwater/map"
+    ],
+    "proof": "Approach closed causeway from each side",
+    "phase": 1
+  },
+  {
+    "id": "MAP04",
+    "group": "World",
+    "title": "Link all eight districts and accessible ferries",
+    "needs": [
+      "MAP03"
+    ],
+    "scope": [
+      "game/bellwater/map"
+    ],
+    "proof": "Test missed last boat and recovery after save",
+    "phase": 1
+  },
+  {
+    "id": "PIX01",
+    "group": "Rendering",
+    "title": "Pack lossless atlas and ground edges",
+    "needs": [
+      "LAB01"
+    ],
+    "scope": [
+      "game/bellwater/pix"
+    ],
+    "proof": "Render all sixteen corner masks at 2x and 3x",
+    "phase": 1
+  },
+  {
+    "id": "PIX02",
+    "group": "Rendering",
+    "title": "Sort actors by feet with canopy fade",
+    "needs": [
+      "PIX01"
+    ],
+    "scope": [
+      "game/bellwater/pix"
+    ],
+    "proof": "Two players cross under a tree",
+    "phase": 1
+  },
+  {
+    "id": "PIX03",
+    "group": "Rendering",
+    "title": "Animate river banks, foam and spillways",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/bellwater/pix"
+    ],
+    "proof": "Check tiled seams across four loop boundaries",
+    "phase": 1
+  },
+  {
+    "id": "PIX04",
+    "group": "Rendering",
+    "title": "Benchmark worst festival canopy",
+    "needs": [
+      "PIX03"
+    ],
+    "scope": [
+      "game/bellwater/pix"
+    ],
+    "proof": "Compare handheld and desktop frame traces",
+    "phase": 1
+  },
+  {
+    "id": "PAD01",
+    "group": "Controls",
+    "title": "Define movement and cardinal focus",
+    "needs": [
+      "ENG01"
+    ],
+    "scope": [
+      "game/bellwater/pad"
+    ],
+    "proof": "Diagonal speed differs under one percent",
+    "phase": 1
+  },
+  {
+    "id": "PAD02",
+    "group": "Controls",
+    "title": "Bind keyboard, pad, touch and remapping",
+    "needs": [
+      "PAD01"
+    ],
+    "scope": [
+      "game/bellwater/pad"
+    ],
+    "proof": "Unplug during held charge",
+    "phase": 1
+  },
+  {
+    "id": "PAD03",
+    "group": "Controls",
+    "title": "Add queue, cancel and tool preview",
+    "needs": [
+      "PAD02"
+    ],
+    "scope": [
+      "game/bellwater/pad"
+    ],
+    "proof": "Cancel spends nothing after a scene change",
+    "phase": 1
+  },
+  {
+    "id": "PAD04",
+    "group": "Controls",
+    "title": "Recover focus across menus",
+    "needs": [
+      "PAD03"
+    ],
+    "scope": [
+      "game/bellwater/pad"
+    ],
+    "proof": "Escape, blur, pause and reconnect leave no stuck input",
+    "phase": 1
+  },
+  {
+    "id": "NET01",
+    "group": "Cooperation",
+    "title": "Add host rules and invitation roles",
+    "needs": [
+      "ENG02"
+    ],
+    "scope": [
+      "game/bellwater/net"
+    ],
+    "proof": "Visitor cannot withdraw from private storage",
+    "phase": 1
+  },
+  {
+    "id": "NET02",
+    "group": "Cooperation",
+    "title": "Serialize conflicting actions in room",
+    "needs": [
+      "NET01"
+    ],
+    "scope": [
+      "game/bellwater/net"
+    ],
+    "proof": "Two harvests produce one payout",
+    "phase": 1
+  },
+  {
+    "id": "NET03",
+    "group": "Cooperation",
+    "title": "Reconcile disconnect and missed days",
+    "needs": [
+      "NET02"
+    ],
+    "scope": [
+      "game/bellwater/net"
+    ],
+    "proof": "Rejoin after three dawns gets journal catchup",
+    "phase": 1
+  },
+  {
+    "id": "NET04",
+    "group": "Cooperation",
+    "title": "Migrate host and test latency",
+    "needs": [
+      "NET03"
+    ],
+    "scope": [
+      "game/bellwater/net"
+    ],
+    "proof": "Disconnect during sale then replay receipt",
+    "phase": 1
+  },
+  {
+    "id": "SAV01",
+    "group": "Persistence",
+    "title": "Define room, slot and personal records",
+    "needs": [
+      "ENG02"
+    ],
+    "scope": [
+      "game/bellwater/sav"
+    ],
+    "proof": "Round-trip empty and max IDs",
+    "phase": 1
+  },
+  {
+    "id": "SAV02",
+    "group": "Persistence",
+    "title": "Write revision and receipt in one transaction",
+    "needs": [
+      "SAV01"
+    ],
+    "scope": [
+      "game/bellwater/sav"
+    ],
+    "proof": "Simulate lost acknowledgement",
+    "phase": 1
+  },
+  {
+    "id": "SAV03",
+    "group": "Persistence",
+    "title": "Implement v0 import and v1 backup restore",
+    "needs": [
+      "SAV02"
+    ],
+    "scope": [
+      "game/bellwater/sav"
+    ],
+    "proof": "Truncated save opens recovery without overwrite",
+    "phase": 1
+  },
+  {
+    "id": "SAV04",
+    "group": "Persistence",
+    "title": "Exercise long saves and rollback",
+    "needs": [
+      "SAV03"
+    ],
+    "scope": [
+      "game/bellwater/sav"
+    ],
+    "proof": "800 days with size budget and staged migration",
+    "phase": 1
+  },
+  {
+    "id": "DAY01",
+    "group": "Calendar",
+    "title": "Implement four seasons and visible clock",
+    "needs": [
+      "ENG02",
+      "SKY01"
+    ],
+    "scope": [
+      "game/bellwater/day"
+    ],
+    "proof": "Day 96 rolls to Bud year two",
+    "phase": 1
+  },
+  {
+    "id": "DAY02",
+    "group": "Calendar",
+    "title": "Seed weather, tides and forecast",
+    "needs": [
+      "DAY01"
+    ],
+    "scope": [
+      "game/bellwater/day"
+    ],
+    "proof": "Reload cannot reroll rare rain",
+    "phase": 1
+  },
+  {
+    "id": "DAY03",
+    "group": "Calendar",
+    "title": "Resolve shared bedtime and absences",
+    "needs": [
+      "DAY02"
+    ],
+    "scope": [
+      "game/bellwater/day"
+    ],
+    "proof": "AFK host and late join do not stall group",
+    "phase": 1
+  },
+  {
+    "id": "DAY04",
+    "group": "Calendar",
+    "title": "Run midnight order and notices",
+    "needs": [
+      "DAY03"
+    ],
+    "scope": [
+      "game/bellwater/day"
+    ],
+    "proof": "Festival, delivery and expiry on same tick",
+    "phase": 1
+  },
+  {
+    "id": "BAG01",
+    "group": "Inventory",
+    "title": "Define item stacks, quality, instance keys",
+    "needs": [
+      "ENG02"
+    ],
+    "scope": [
+      "game/bellwater/bag"
+    ],
+    "proof": "Merge cap and reject mismatched qualities",
+    "phase": 1
+  },
+  {
+    "id": "BAG02",
+    "group": "Inventory",
+    "title": "Implement quick belt, split and sort",
+    "needs": [
+      "BAG01"
+    ],
+    "scope": [
+      "game/bellwater/bag"
+    ],
+    "proof": "Fuzz drag cancellation with full slots",
+    "phase": 1
+  },
+  {
+    "id": "BAG03",
+    "group": "Inventory",
+    "title": "Connect locked household and town chests",
+    "needs": [
+      "BAG02"
+    ],
+    "scope": [
+      "game/bellwater/bag"
+    ],
+    "proof": "Two simultaneous last-stack requests",
+    "phase": 1
+  },
+  {
+    "id": "BAG04",
+    "group": "Inventory",
+    "title": "Add recovery mailbox and search",
+    "needs": [
+      "BAG03"
+    ],
+    "scope": [
+      "game/bellwater/bag"
+    ],
+    "proof": "Collect overflow exactly once after reconnect",
+    "phase": 1
+  },
+  {
+    "id": "HUD01",
+    "group": "Interface",
+    "title": "Display tide strip and selected tool",
+    "needs": [
+      "PAD01",
+      "PIX01"
+    ],
+    "scope": [
+      "game/bellwater/hud"
+    ],
+    "proof": "All time labels at narrow width",
+    "phase": 1
+  },
+  {
+    "id": "HUD02",
+    "group": "Interface",
+    "title": "Build satchel and recipe comparison",
+    "needs": [
+      "HUD01"
+    ],
+    "scope": [
+      "game/bellwater/hud"
+    ],
+    "proof": "Missing items also shown in text",
+    "phase": 1
+  },
+  {
+    "id": "HUD03",
+    "group": "Interface",
+    "title": "Design journal with goal and location hints",
+    "needs": [
+      "HUD02"
+    ],
+    "scope": [
+      "game/bellwater/hud"
+    ],
+    "proof": "Old clues remain after a season skip",
+    "phase": 1
+  },
+  {
+    "id": "HUD04",
+    "group": "Interface",
+    "title": "Handle splits, safe areas and large type",
+    "needs": [
+      "HUD03"
+    ],
+    "scope": [
+      "game/bellwater/hud"
+    ],
+    "proof": "Capture longest translations at 200 percent",
+    "phase": 1
+  },
+  {
+    "id": "FAR01",
+    "group": "Cultivation",
+    "title": "Till, seed and mark moisture",
+    "needs": [
+      "DAY01",
+      "BAG01",
+      "MAP01"
+    ],
+    "scope": [
+      "game/bellwater/far"
+    ],
+    "proof": "Two players planting same tile",
+    "phase": 1
+  },
+  {
+    "id": "FAR02",
+    "group": "Cultivation",
+    "title": "Grow stages and show readiness",
+    "needs": [
+      "FAR01"
+    ],
+    "scope": [
+      "game/bellwater/far"
+    ],
+    "proof": "Dry day pauses, rain counts once",
+    "phase": 1
+  },
+  {
+    "id": "FAR03",
+    "group": "Cultivation",
+    "title": "Harvest quality, regrowth and rotations",
+    "needs": [
+      "FAR02"
+    ],
+    "scope": [
+      "game/bellwater/far"
+    ],
+    "proof": "Final harvest crosses season safely",
+    "phase": 1
+  },
+  {
+    "id": "FAR04",
+    "group": "Cultivation",
+    "title": "Design raised beds and protected nursery",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/bellwater/far"
+    ],
+    "proof": "A missed window leaves starter path open",
+    "phase": 1
+  },
+  {
+    "id": "TIN01",
+    "group": "Waterworks",
+    "title": "Model sluice graph and reservoirs",
+    "needs": [
+      "FAR02",
+      "DAY02"
+    ],
+    "scope": [
+      "game/bellwater/tin"
+    ],
+    "proof": "Reject loops that manufacture water",
+    "phase": 1
+  },
+  {
+    "id": "TIN02",
+    "group": "Waterworks",
+    "title": "Implement flow preview and drain control",
+    "needs": [
+      "TIN01"
+    ],
+    "scope": [
+      "game/bellwater/tin"
+    ],
+    "proof": "One gate shared between two fields",
+    "phase": 1
+  },
+  {
+    "id": "TIN03",
+    "group": "Waterworks",
+    "title": "Simulate salt and reed filtration",
+    "needs": [
+      "TIN02"
+    ],
+    "scope": [
+      "game/bellwater/tin"
+    ],
+    "proof": "Flood recedes with manual bypass",
+    "phase": 1
+  },
+  {
+    "id": "TIN04",
+    "group": "Waterworks",
+    "title": "Design valley-scale allocation vote",
+    "needs": [
+      "TIN03"
+    ],
+    "scope": [
+      "game/bellwater/tin"
+    ],
+    "proof": "Tied vote keeps prior canal configuration",
+    "phase": 1
+  },
+  {
+    "id": "ECO01",
+    "group": "Trade",
+    "title": "Set seed shop stock and starter grant",
+    "needs": [
+      "BAG02",
+      "DAY01"
+    ],
+    "scope": [
+      "game/bellwater/eco"
+    ],
+    "proof": "Spend all cash and recover free seeds",
+    "phase": 1
+  },
+  {
+    "id": "ECO02",
+    "group": "Trade",
+    "title": "Ship overnight with forecast breakdown",
+    "needs": [
+      "ECO01"
+    ],
+    "scope": [
+      "game/bellwater/eco"
+    ],
+    "proof": "Disconnect after loading sale",
+    "phase": 1
+  },
+  {
+    "id": "ECO03",
+    "group": "Trade",
+    "title": "Add rolling demand and commissions",
+    "needs": [
+      "ECO02"
+    ],
+    "scope": [
+      "game/bellwater/eco"
+    ],
+    "proof": "1000 identical sales hit bounded floor",
+    "phase": 1
+  },
+  {
+    "id": "ECO04",
+    "group": "Trade",
+    "title": "Audit prices across play styles",
+    "needs": [
+      "ECO03"
+    ],
+    "scope": [
+      "game/bellwater/eco"
+    ],
+    "proof": "Compare hourly income, time to first upgrade and arbitrage",
+    "phase": 1
+  },
+  {
+    "id": "NPC01",
+    "group": "Residents",
+    "title": "Build anchor schedules and detours",
+    "needs": [
+      "MAP01",
+      "DAY01"
+    ],
+    "scope": [
+      "game/bellwater/npc"
+    ],
+    "proof": "Block route while rain begins",
+    "phase": 1
+  },
+  {
+    "id": "NPC02",
+    "group": "Residents",
+    "title": "Resolve speech priorities and daily flags",
+    "needs": [
+      "NPC01"
+    ],
+    "scope": [
+      "game/bellwater/npc"
+    ],
+    "proof": "Festival greeting beats routine",
+    "phase": 1
+  },
+  {
+    "id": "NPC03",
+    "group": "Residents",
+    "title": "Present illustrated portraits and reactions",
+    "needs": [
+      "NPC02"
+    ],
+    "scope": [
+      "game/bellwater/npc"
+    ],
+    "proof": "Skip and replay without regrant",
+    "phase": 1
+  },
+  {
+    "id": "NPC04",
+    "group": "Residents",
+    "title": "Simulate full town weeks",
+    "needs": [
+      "NPC03"
+    ],
+    "scope": [
+      "game/bellwater/npc"
+    ],
+    "proof": "No two people reserve the same work seat",
+    "phase": 1
+  },
+  {
+    "id": "SFX01",
+    "group": "Sound",
+    "title": "Create bus graph and unlock on input",
+    "needs": [
+      "LAB01"
+    ],
+    "scope": [
+      "game/bellwater/sfx"
+    ],
+    "proof": "Reload muted on phone",
+    "phase": 1
+  },
+  {
+    "id": "SFX02",
+    "group": "Sound",
+    "title": "Record or synthesize soil, seed and splash families",
+    "needs": [
+      "SFX01"
+    ],
+    "scope": [
+      "game/bellwater/sfx"
+    ],
+    "proof": "Inspect random repeat and clipping",
+    "phase": 1
+  },
+  {
+    "id": "SFX03",
+    "group": "Sound",
+    "title": "Mix distance, occlusion and interior sends",
+    "needs": [
+      "SFX02"
+    ],
+    "scope": [
+      "game/bellwater/sfx"
+    ],
+    "proof": "Door threshold never clicks",
+    "phase": 1
+  },
+  {
+    "id": "SFX04",
+    "group": "Sound",
+    "title": "Review busy market on speakers and headphones",
+    "needs": [
+      "SFX03"
+    ],
+    "scope": [
+      "game/bellwater/sfx"
+    ],
+    "proof": "Capture peaks and caption timing",
+    "phase": 1
+  },
+  {
+    "id": "ACC01",
+    "group": "Accessibility",
+    "title": "Add contrast and pattern modes",
+    "needs": [
+      "PAD02",
+      "HUD01"
+    ],
+    "scope": [
+      "game/bellwater/acc"
+    ],
+    "proof": "Identify wet versus planted in grayscale",
+    "phase": 1
+  },
+  {
+    "id": "ACC02",
+    "group": "Accessibility",
+    "title": "Expose pause assists and relaxed tasks",
+    "needs": [
+      "ACC01"
+    ],
+    "scope": [
+      "game/bellwater/acc"
+    ],
+    "proof": "Complete fishing without timed presses",
+    "phase": 1
+  },
+  {
+    "id": "ACC03",
+    "group": "Accessibility",
+    "title": "Implement reduced motion and flash cap",
+    "needs": [
+      "ACC02"
+    ],
+    "scope": [
+      "game/bellwater/acc"
+    ],
+    "proof": "No shake or repeated high contrast flashes",
+    "phase": 1
+  },
+  {
+    "id": "ACC04",
+    "group": "Accessibility",
+    "title": "Run independent accessibility sessions",
+    "needs": [
+      "ACC03"
+    ],
+    "scope": [
+      "game/bellwater/acc"
+    ],
+    "proof": "Log consented aggregate findings and retest",
+    "phase": 1
+  },
+  {
+    "id": "CRA01",
+    "group": "Workshop",
+    "title": "Load recipe graph and missing-source hints",
+    "needs": [
+      "BAG02",
+      "ECO01"
+    ],
+    "scope": [
+      "game/bellwater/cra"
+    ],
+    "proof": "Detect cycles and unreachable stations",
+    "phase": 2
+  },
+  {
+    "id": "CRA02",
+    "group": "Workshop",
+    "title": "Reserve ingredients and build queue",
+    "needs": [
+      "CRA01"
+    ],
+    "scope": [
+      "game/bellwater/cra"
+    ],
+    "proof": "Cancel on full bag returns exact inputs",
+    "phase": 2
+  },
+  {
+    "id": "CRA03",
+    "group": "Workshop",
+    "title": "Attach stations, power and worker permissions",
+    "needs": [
+      "CRA02"
+    ],
+    "scope": [
+      "game/bellwater/cra"
+    ],
+    "proof": "Relocate busy station and save",
+    "phase": 2
+  },
+  {
+    "id": "CRA04",
+    "group": "Workshop",
+    "title": "Add repeat orders and pinned goals",
+    "needs": [
+      "CRA03"
+    ],
+    "scope": [
+      "game/bellwater/cra"
+    ],
+    "proof": "Exhaust fuel with no free output",
+    "phase": 2
+  },
+  {
+    "id": "SKL01",
+    "group": "Skills",
+    "title": "Add five skill ledgers and level curve",
+    "needs": [
+      "FAR02"
+    ],
+    "scope": [
+      "game/bellwater/skl"
+    ],
+    "proof": "Idle commands yield no experience",
+    "phase": 2
+  },
+  {
+    "id": "SKL02",
+    "group": "Skills",
+    "title": "Offer paired specializations and respec",
+    "needs": [
+      "SKL01"
+    ],
+    "scope": [
+      "game/bellwater/skl"
+    ],
+    "proof": "Respec mid-cycle cannot double output",
+    "phase": 2
+  },
+  {
+    "id": "SKL03",
+    "group": "Skills",
+    "title": "Teach mentorship through practical lessons",
+    "needs": [
+      "SKL02"
+    ],
+    "scope": [
+      "game/bellwater/skl"
+    ],
+    "proof": "Second player may learn independently",
+    "phase": 2
+  },
+  {
+    "id": "SKL04",
+    "group": "Skills",
+    "title": "Unlock mastery projects and catchup",
+    "needs": [
+      "SKL03"
+    ],
+    "scope": [
+      "game/bellwater/skl"
+    ],
+    "proof": "Alternate skill passes last license",
+    "phase": 2
+  },
+  {
+    "id": "WOD01",
+    "group": "Orchard",
+    "title": "Plant cuttings with shadow preview",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/bellwater/wod"
+    ],
+    "proof": "Trunk cannot block only exit",
+    "phase": 2
+  },
+  {
+    "id": "WOD02",
+    "group": "Orchard",
+    "title": "Implement blossom and pollination",
+    "needs": [
+      "WOD01"
+    ],
+    "scope": [
+      "game/bellwater/wod"
+    ],
+    "proof": "Two adjacent types boost once",
+    "phase": 2
+  },
+  {
+    "id": "WOD03",
+    "group": "Orchard",
+    "title": "Graft and tap with durable identity",
+    "needs": [
+      "WOD02"
+    ],
+    "scope": [
+      "game/bellwater/wod"
+    ],
+    "proof": "Moving tree preserves age and tap",
+    "phase": 2
+  },
+  {
+    "id": "WOD04",
+    "group": "Orchard",
+    "title": "Grow shelter belts and winter stock",
+    "needs": [
+      "WOD03"
+    ],
+    "scope": [
+      "game/bellwater/wod"
+    ],
+    "proof": "Restore cleared species from nursery",
+    "phase": 2
+  },
+  {
+    "id": "FOR01",
+    "group": "Gathering",
+    "title": "Spawn forage by substrate and tide",
+    "needs": [
+      "MAP02",
+      "DAY02"
+    ],
+    "scope": [
+      "game/bellwater/for"
+    ],
+    "proof": "Reload retains harvested flag",
+    "phase": 2
+  },
+  {
+    "id": "FOR02",
+    "group": "Gathering",
+    "title": "Add logging and coppice cycle",
+    "needs": [
+      "FOR01"
+    ],
+    "scope": [
+      "game/bellwater/for"
+    ],
+    "proof": "Last stump returns",
+    "phase": 2
+  },
+  {
+    "id": "FOR03",
+    "group": "Gathering",
+    "title": "Read trails, fungi and storm wrack",
+    "needs": [
+      "FOR02"
+    ],
+    "scope": [
+      "game/bellwater/for"
+    ],
+    "proof": "Accessible trail without relying on hue",
+    "phase": 2
+  },
+  {
+    "id": "FOR04",
+    "group": "Gathering",
+    "title": "Maintain communal collection limits",
+    "needs": [
+      "FOR03"
+    ],
+    "scope": [
+      "game/bellwater/for"
+    ],
+    "proof": "Visitors cannot strip town supply",
+    "phase": 2
+  },
+  {
+    "id": "PET01",
+    "group": "Husbandry",
+    "title": "Place pens and adopt first flock",
+    "needs": [
+      "FAR03",
+      "ECO02"
+    ],
+    "scope": [
+      "game/bellwater/pet"
+    ],
+    "proof": "Capacity and blocked doorway",
+    "phase": 2
+  },
+  {
+    "id": "PET02",
+    "group": "Husbandry",
+    "title": "Manage fodder, brushing and pasture",
+    "needs": [
+      "PET01"
+    ],
+    "scope": [
+      "game/bellwater/pet"
+    ],
+    "proof": "Shared feeding cannot double spend",
+    "phase": 2
+  },
+  {
+    "id": "PET03",
+    "group": "Husbandry",
+    "title": "Collect produce and breed markings",
+    "needs": [
+      "PET02"
+    ],
+    "scope": [
+      "game/bellwater/pet"
+    ],
+    "proof": "Hatch into full pen queues safely",
+    "phase": 2
+  },
+  {
+    "id": "PET04",
+    "group": "Husbandry",
+    "title": "Add companion routines and winter shelter",
+    "needs": [
+      "PET03"
+    ],
+    "scope": [
+      "game/bellwater/pet"
+    ],
+    "proof": "Pet warps clear of exit",
+    "phase": 2
+  },
+  {
+    "id": "FIS01",
+    "group": "Fishing",
+    "title": "Build species tables and shadow tells",
+    "needs": [
+      "TIN01",
+      "BAG02"
+    ],
+    "scope": [
+      "game/bellwater/fis"
+    ],
+    "proof": "Validate time, tide and biome intersections",
+    "phase": 2
+  },
+  {
+    "id": "FIS02",
+    "group": "Fishing",
+    "title": "Cast, drift, land or release",
+    "needs": [
+      "FIS01"
+    ],
+    "scope": [
+      "game/bellwater/fis"
+    ],
+    "proof": "Relaxed mode yields same story catch",
+    "phase": 2
+  },
+  {
+    "id": "FIS03",
+    "group": "Fishing",
+    "title": "Add trap baskets, baits and hatchery",
+    "needs": [
+      "FIS02"
+    ],
+    "scope": [
+      "game/bellwater/fis"
+    ],
+    "proof": "Bait cannot spend twice on storm",
+    "phase": 2
+  },
+  {
+    "id": "FIS04",
+    "group": "Fishing",
+    "title": "Stage long migrations and trophy journal",
+    "needs": [
+      "FIS03"
+    ],
+    "scope": [
+      "game/bellwater/fis"
+    ],
+    "proof": "Missed run creates repeatable research route",
+    "phase": 2
+  },
+  {
+    "id": "BUG01",
+    "group": "Field guide",
+    "title": "Document critter movement and sightings",
+    "needs": [
+      "FOR01",
+      "DAY02"
+    ],
+    "scope": [
+      "game/bellwater/bug"
+    ],
+    "proof": "No duplicate stamp from one sighting",
+    "phase": 2
+  },
+  {
+    "id": "BUG02",
+    "group": "Field guide",
+    "title": "Model insect host beds",
+    "needs": [
+      "BUG01"
+    ],
+    "scope": [
+      "game/bellwater/bug"
+    ],
+    "proof": "Remove host and restore via cuttings",
+    "phase": 2
+  },
+  {
+    "id": "BUG03",
+    "group": "Field guide",
+    "title": "Introduce nocturnal surveys and sound marks",
+    "needs": [
+      "BUG02"
+    ],
+    "scope": [
+      "game/bellwater/bug"
+    ],
+    "proof": "Silent mode points to same species",
+    "phase": 2
+  },
+  {
+    "id": "BUG04",
+    "group": "Field guide",
+    "title": "Reward habitat networks",
+    "needs": [
+      "BUG03"
+    ],
+    "scope": [
+      "game/bellwater/bug"
+    ],
+    "proof": "Full journal after missed migrations",
+    "phase": 2
+  },
+  {
+    "id": "HOM01",
+    "group": "Housing",
+    "title": "Place shells, rotate and refund",
+    "needs": [
+      "CRA01",
+      "MAP02"
+    ],
+    "scope": [
+      "game/bellwater/hom"
+    ],
+    "proof": "Validate footprint against ferry path",
+    "phase": 2
+  },
+  {
+    "id": "HOM02",
+    "group": "Housing",
+    "title": "Add room upgrades and lighting",
+    "needs": [
+      "HOM01"
+    ],
+    "scope": [
+      "game/bellwater/hom"
+    ],
+    "proof": "Move occupied house with storage",
+    "phase": 2
+  },
+  {
+    "id": "HOM03",
+    "group": "Housing",
+    "title": "Save layouts and dye furniture",
+    "needs": [
+      "HOM02"
+    ],
+    "scope": [
+      "game/bellwater/hom"
+    ],
+    "proof": "Restore deleted catalog entry as voucher",
+    "phase": 2
+  },
+  {
+    "id": "HOM04",
+    "group": "Housing",
+    "title": "Support shared kitchens and guest rooms",
+    "needs": [
+      "HOM03"
+    ],
+    "scope": [
+      "game/bellwater/hom"
+    ],
+    "proof": "Remove permission during rearrangement",
+    "phase": 2
+  },
+  {
+    "id": "COO01",
+    "group": "Kitchen",
+    "title": "Unlock stove and recipe notebook",
+    "needs": [
+      "CRA02",
+      "FAR03"
+    ],
+    "scope": [
+      "game/bellwater/coo"
+    ],
+    "proof": "Make soup with either root",
+    "phase": 2
+  },
+  {
+    "id": "COO02",
+    "group": "Kitchen",
+    "title": "Serve timed buffs and packed meals",
+    "needs": [
+      "COO01"
+    ],
+    "scope": [
+      "game/bellwater/coo"
+    ],
+    "proof": "Duplicate food replaces effect",
+    "phase": 2
+  },
+  {
+    "id": "COO03",
+    "group": "Kitchen",
+    "title": "Host supper and dietary alternatives",
+    "needs": [
+      "COO02"
+    ],
+    "scope": [
+      "game/bellwater/coo"
+    ],
+    "proof": "Every invitation can be accepted",
+    "phase": 2
+  },
+  {
+    "id": "COO04",
+    "group": "Kitchen",
+    "title": "Record regional cookbooks",
+    "needs": [
+      "COO03"
+    ],
+    "scope": [
+      "game/bellwater/coo"
+    ],
+    "proof": "Recover forgotten dish after chapter",
+    "phase": 2
+  },
+  {
+    "id": "ARC01",
+    "group": "Narrative",
+    "title": "Build conditions and personal scene queue",
+    "needs": [
+      "NPC02",
+      "HUD03"
+    ],
+    "scope": [
+      "game/bellwater/arc"
+    ],
+    "proof": "Skip credits same facts as view",
+    "phase": 2
+  },
+  {
+    "id": "ARC02",
+    "group": "Narrative",
+    "title": "Branch promises and evidence flags",
+    "needs": [
+      "ARC01"
+    ],
+    "scope": [
+      "game/bellwater/arc"
+    ],
+    "proof": "Both testimonies accessible after disagreement",
+    "phase": 2
+  },
+  {
+    "id": "ARC03",
+    "group": "Narrative",
+    "title": "Replay journals and ambient delivery",
+    "needs": [
+      "ARC02"
+    ],
+    "scope": [
+      "game/bellwater/arc"
+    ],
+    "proof": "Skip three letters then catch up",
+    "phase": 2
+  },
+  {
+    "id": "ARC04",
+    "group": "Narrative",
+    "title": "Restore scenes during multiplayer cut",
+    "needs": [
+      "ARC03"
+    ],
+    "scope": [
+      "game/bellwater/arc"
+    ],
+    "proof": "One viewer leaves and returns",
+    "phase": 2
+  },
+  {
+    "id": "BND01",
+    "group": "Bonds",
+    "title": "Award visits and working together",
+    "needs": [
+      "NPC02"
+    ],
+    "scope": [
+      "game/bellwater/bnd"
+    ],
+    "proof": "Repeat talk not farmable",
+    "phase": 2
+  },
+  {
+    "id": "BND02",
+    "group": "Bonds",
+    "title": "Add gifts, preferences and birthday replies",
+    "needs": [
+      "BND01"
+    ],
+    "scope": [
+      "game/bellwater/bnd"
+    ],
+    "proof": "Refusal cannot lose critical item",
+    "phase": 2
+  },
+  {
+    "id": "BND03",
+    "group": "Bonds",
+    "title": "Stage personal errands and repair arguments",
+    "needs": [
+      "BND02"
+    ],
+    "scope": [
+      "game/bellwater/bnd"
+    ],
+    "proof": "Skip apology and return later",
+    "phase": 2
+  },
+  {
+    "id": "BND04",
+    "group": "Bonds",
+    "title": "Keep schedules after max bond",
+    "needs": [
+      "BND03"
+    ],
+    "scope": [
+      "game/bellwater/bnd"
+    ],
+    "proof": "Post-arc lines vary by season",
+    "phase": 2
+  },
+  {
+    "id": "EVT01",
+    "group": "Festivals",
+    "title": "Schedule gatherings and detours",
+    "needs": [
+      "NPC02",
+      "DAY03"
+    ],
+    "scope": [
+      "game/bellwater/evt"
+    ],
+    "proof": "Shop proxy works during crowd",
+    "phase": 2
+  },
+  {
+    "id": "EVT02",
+    "group": "Festivals",
+    "title": "Build practice and cooperative games",
+    "needs": [
+      "EVT01"
+    ],
+    "scope": [
+      "game/bellwater/evt"
+    ],
+    "proof": "Spectator receives story beats",
+    "phase": 2
+  },
+  {
+    "id": "EVT03",
+    "group": "Festivals",
+    "title": "Stage procession and storm alternatives",
+    "needs": [
+      "EVT02"
+    ],
+    "scope": [
+      "game/bellwater/evt"
+    ],
+    "proof": "Restore map after disconnect",
+    "phase": 2
+  },
+  {
+    "id": "EVT04",
+    "group": "Festivals",
+    "title": "Check annual variations and memory shelf",
+    "needs": [
+      "EVT03"
+    ],
+    "scope": [
+      "game/bellwater/evt"
+    ],
+    "proof": "No season locked unique reward",
+    "phase": 2
+  },
+  {
+    "id": "MUS01",
+    "group": "Score",
+    "title": "Compose original river motif and variations",
+    "needs": [
+      "SFX01",
+      "DAY02"
+    ],
+    "scope": [
+      "game/bellwater/mus"
+    ],
+    "proof": "Review separate stems with cue sheet",
+    "phase": 2
+  },
+  {
+    "id": "MUS02",
+    "group": "Score",
+    "title": "Crossfade seasonal arrangements",
+    "needs": [
+      "MUS01"
+    ],
+    "scope": [
+      "game/bellwater/mus"
+    ],
+    "proof": "No drift after ten loops",
+    "phase": 2
+  },
+  {
+    "id": "MUS03",
+    "group": "Score",
+    "title": "Layer storm, home and milestone counterlines",
+    "needs": [
+      "MUS02"
+    ],
+    "scope": [
+      "game/bellwater/mus"
+    ],
+    "proof": "Dialogue ducking restores level",
+    "phase": 2
+  },
+  {
+    "id": "MUS04",
+    "group": "Score",
+    "title": "Record long-session fatigue feedback",
+    "needs": [
+      "MUS03"
+    ],
+    "scope": [
+      "game/bellwater/mus"
+    ],
+    "proof": "Check quiet minutes and seamless resumes",
+    "phase": 2
+  },
+  {
+    "id": "DIG01",
+    "group": "Expeditions",
+    "title": "Generate stratified quarry routes",
+    "needs": [
+      "CRA02",
+      "MAP03"
+    ],
+    "scope": [
+      "game/bellwater/dig"
+    ],
+    "proof": "1000 seeds all reach refuge",
+    "phase": 3
+  },
+  {
+    "id": "DIG02",
+    "group": "Expeditions",
+    "title": "Mine stone and veins with stamina preview",
+    "needs": [
+      "DIG01"
+    ],
+    "scope": [
+      "game/bellwater/dig"
+    ],
+    "proof": "Broken tool still allows exit",
+    "phase": 3
+  },
+  {
+    "id": "DIG03",
+    "group": "Expeditions",
+    "title": "Open tide lifts and side rooms",
+    "needs": [
+      "DIG02"
+    ],
+    "scope": [
+      "game/bellwater/dig"
+    ],
+    "proof": "Return after dawn with keys preserved",
+    "phase": 3
+  },
+  {
+    "id": "DIG04",
+    "group": "Expeditions",
+    "title": "Generate rotating observatory trials",
+    "needs": [
+      "DIG03"
+    ],
+    "scope": [
+      "game/bellwater/dig"
+    ],
+    "proof": "No seed requires random rare drop",
+    "phase": 3
+  },
+  {
+    "id": "BAT01",
+    "group": "Caverns",
+    "title": "Design lantern stress and dodge tells",
+    "needs": [
+      "DIG01"
+    ],
+    "scope": [
+      "game/bellwater/bat"
+    ],
+    "proof": "Colorless tells readable",
+    "phase": 3
+  },
+  {
+    "id": "BAT02",
+    "group": "Caverns",
+    "title": "Offer lure, shield and calming routes",
+    "needs": [
+      "BAT01"
+    ],
+    "scope": [
+      "game/bellwater/bat"
+    ],
+    "proof": "Complete without attack inputs",
+    "phase": 3
+  },
+  {
+    "id": "BAT03",
+    "group": "Caverns",
+    "title": "Add gear sockets and salvage",
+    "needs": [
+      "BAT02"
+    ],
+    "scope": [
+      "game/bellwater/bat"
+    ],
+    "proof": "Unequip at capacity",
+    "phase": 3
+  },
+  {
+    "id": "BAT04",
+    "group": "Caverns",
+    "title": "Run guardian and recovery scenarios",
+    "needs": [
+      "BAT03"
+    ],
+    "scope": [
+      "game/bellwater/bat"
+    ],
+    "proof": "Collapse returns essential tools",
+    "phase": 3
+  },
+  {
+    "id": "MUSM01",
+    "group": "Archives",
+    "title": "Catalog shards and field rubbings",
+    "needs": [
+      "ARC01",
+      "DIG02"
+    ],
+    "scope": [
+      "game/bellwater/musm"
+    ],
+    "proof": "Duplicate credited once",
+    "phase": 3
+  },
+  {
+    "id": "MUSM02",
+    "group": "Archives",
+    "title": "Curate wing arrangement and plaques",
+    "needs": [
+      "MUSM01"
+    ],
+    "scope": [
+      "game/bellwater/musm"
+    ],
+    "proof": "Fallback if original donor away",
+    "phase": 3
+  },
+  {
+    "id": "MUSM03",
+    "group": "Archives",
+    "title": "Open listening rooms and guided routes",
+    "needs": [
+      "MUSM02"
+    ],
+    "scope": [
+      "game/bellwater/musm"
+    ],
+    "proof": "Caption every audio clue",
+    "phase": 3
+  },
+  {
+    "id": "MUSM04",
+    "group": "Archives",
+    "title": "Restore final mural from clues",
+    "needs": [
+      "MUSM03"
+    ],
+    "scope": [
+      "game/bellwater/musm"
+    ],
+    "proof": "Partial collection remains navigable",
+    "phase": 3
+  },
+  {
+    "id": "KIN01",
+    "group": "Households",
+    "title": "Implement explicit invitations and boundaries",
+    "needs": [
+      "BND03",
+      "HOM02"
+    ],
+    "scope": [
+      "game/bellwater/kin"
+    ],
+    "proof": "Decline keeps normal events",
+    "phase": 3
+  },
+  {
+    "id": "KIN02",
+    "group": "Households",
+    "title": "Add household agreement and room assignment",
+    "needs": [
+      "KIN01"
+    ],
+    "scope": [
+      "game/bellwater/kin"
+    ],
+    "proof": "Conflicting invite resolves once",
+    "phase": 3
+  },
+  {
+    "id": "KIN03",
+    "group": "Households",
+    "title": "Offer caring for wards and shared projects",
+    "needs": [
+      "KIN02"
+    ],
+    "scope": [
+      "game/bellwater/kin"
+    ],
+    "proof": "Solo access to same upgrades",
+    "phase": 3
+  },
+  {
+    "id": "KIN04",
+    "group": "Households",
+    "title": "Provide amicable separation and returns",
+    "needs": [
+      "KIN03"
+    ],
+    "scope": [
+      "game/bellwater/kin"
+    ],
+    "proof": "No lost guest property",
+    "phase": 3
+  },
+  {
+    "id": "FAS01",
+    "group": "Wardrobe",
+    "title": "Author body palettes and inclusive hair",
+    "needs": [
+      "BAG02",
+      "PIX02"
+    ],
+    "scope": [
+      "game/bellwater/fas"
+    ],
+    "proof": "Check four directions for clipping",
+    "phase": 2
+  },
+  {
+    "id": "FAS02",
+    "group": "Wardrobe",
+    "title": "Add dye and loom previews",
+    "needs": [
+      "FAS01"
+    ],
+    "scope": [
+      "game/bellwater/fas"
+    ],
+    "proof": "Cancel spends no pigment",
+    "phase": 2
+  },
+  {
+    "id": "FAS03",
+    "group": "Wardrobe",
+    "title": "Layer weather gear and hats",
+    "needs": [
+      "FAS02"
+    ],
+    "scope": [
+      "game/bellwater/fas"
+    ],
+    "proof": "Use tool with widest hat",
+    "phase": 2
+  },
+  {
+    "id": "FAS04",
+    "group": "Wardrobe",
+    "title": "Save outfits and festival costumes",
+    "needs": [
+      "FAS03"
+    ],
+    "scope": [
+      "game/bellwater/fas"
+    ],
+    "proof": "Outfit restored after event",
+    "phase": 2
+  },
+  {
+    "id": "REQ01",
+    "group": "Requests",
+    "title": "Generate board requests from local stock",
+    "needs": [
+      "ARC01",
+      "ECO02"
+    ],
+    "scope": [
+      "game/bellwater/req"
+    ],
+    "proof": "No unavailable item on mandatory route",
+    "phase": 2
+  },
+  {
+    "id": "REQ02",
+    "group": "Requests",
+    "title": "Post multi-day community orders",
+    "needs": [
+      "REQ01"
+    ],
+    "scope": [
+      "game/bellwater/req"
+    ],
+    "proof": "Concurrent final deposits give one reward",
+    "phase": 2
+  },
+  {
+    "id": "REQ03",
+    "group": "Requests",
+    "title": "Build route letters and reminders",
+    "needs": [
+      "REQ02"
+    ],
+    "scope": [
+      "game/bellwater/req"
+    ],
+    "proof": "Expired request returns deposit",
+    "phase": 2
+  },
+  {
+    "id": "REQ04",
+    "group": "Requests",
+    "title": "Tune challenge contracts",
+    "needs": [
+      "REQ03"
+    ],
+    "scope": [
+      "game/bellwater/req"
+    ],
+    "proof": "Recovery route after failed streak",
+    "phase": 2
+  },
+  {
+    "id": "SEA01",
+    "group": "Travel",
+    "title": "Launch punt and dock menu",
+    "needs": [
+      "MAP03",
+      "TIN02"
+    ],
+    "scope": [
+      "game/bellwater/sea"
+    ],
+    "proof": "Cancel while boarding",
+    "phase": 3
+  },
+  {
+    "id": "SEA02",
+    "group": "Travel",
+    "title": "Route tides and unlock shortcuts",
+    "needs": [
+      "SEA01"
+    ],
+    "scope": [
+      "game/bellwater/sea"
+    ],
+    "proof": "Missed crossing has signposted detour",
+    "phase": 3
+  },
+  {
+    "id": "SEA03",
+    "group": "Travel",
+    "title": "Design remote salt islands and camp",
+    "needs": [
+      "SEA02"
+    ],
+    "scope": [
+      "game/bellwater/sea"
+    ],
+    "proof": "Drop-in teammate has return token",
+    "phase": 3
+  },
+  {
+    "id": "SEA04",
+    "group": "Travel",
+    "title": "Restore floodplain rail",
+    "needs": [
+      "SEA03"
+    ],
+    "scope": [
+      "game/bellwater/sea"
+    ],
+    "proof": "Party reconnect in transit",
+    "phase": 3
+  },
+  {
+    "id": "END01",
+    "group": "Legacy",
+    "title": "Build seasonal recap and optional ratings",
+    "needs": [
+      "SEA03",
+      "MUSM03",
+      "SKL03"
+    ],
+    "scope": [
+      "game/bellwater/end"
+    ],
+    "proof": "No shame for delayed chapter",
+    "phase": 4
+  },
+  {
+    "id": "END02",
+    "group": "Legacy",
+    "title": "Unlock challenge variations and modifiers",
+    "needs": [
+      "END01"
+    ],
+    "scope": [
+      "game/bellwater/end"
+    ],
+    "proof": "Disable difficult modifiers freely",
+    "phase": 4
+  },
+  {
+    "id": "END03",
+    "group": "Legacy",
+    "title": "Create public garden showcase with consent",
+    "needs": [
+      "END02"
+    ],
+    "scope": [
+      "game/bellwater/end"
+    ],
+    "proof": "Remove display without affecting home",
+    "phase": 4
+  },
+  {
+    "id": "END04",
+    "group": "Legacy",
+    "title": "Add legacy seed and replay options",
+    "needs": [
+      "END03"
+    ],
+    "scope": [
+      "game/bellwater/end"
+    ],
+    "proof": "Starting new slot never mutates original",
+    "phase": 4
+  },
+  {
+    "id": "QA01",
+    "group": "Assurance",
+    "title": "Create headless fixture loader",
+    "needs": [],
+    "scope": [
+      "game/bellwater/qa"
+    ],
+    "proof": "Fixed seed gives identical hashes",
+    "phase": 0
+  },
+  {
+    "id": "QA02",
+    "group": "Assurance",
+    "title": "Add property and mutation runners",
+    "needs": [
+      "QA01"
+    ],
+    "scope": [
+      "game/bellwater/qa"
+    ],
+    "proof": "Kill dupe and boundary mutants",
+    "phase": 0
+  },
+  {
+    "id": "QA03",
+    "group": "Assurance",
+    "title": "Capture visual, input and audio baselines",
+    "needs": [
+      "QA02"
+    ],
+    "scope": [
+      "game/bellwater/qa"
+    ],
+    "proof": "Reject stale hash and viewport mismatch",
+    "phase": 0
+  },
+  {
+    "id": "QA04",
+    "group": "Assurance",
+    "title": "Publish evidence index and regression recipe",
+    "needs": [
+      "QA03"
+    ],
+    "scope": [
+      "game/bellwater/qa"
+    ],
+    "proof": "Reproduce bug from minimal steps",
+    "phase": 0
+  },
+  {
+    "id": "REL01",
+    "group": "Operations",
+    "title": "Audit dependency rights and asset sources",
+    "needs": [
+      "END04",
+      "QA04"
+    ],
+    "scope": [
+      "game/bellwater/rel"
+    ],
+    "proof": "Unknown origin blocks package",
+    "phase": 5
+  },
+  {
+    "id": "REL02",
+    "group": "Operations",
+    "title": "Dry run rollback and data recovery",
+    "needs": [
+      "REL01"
+    ],
+    "scope": [
+      "game/bellwater/rel"
+    ],
+    "proof": "Reopen before and after fixture saves",
+    "phase": 5
+  },
+  {
+    "id": "REL03",
+    "group": "Operations",
+    "title": "Rehearse incident and support flows",
+    "needs": [
+      "REL02"
+    ],
+    "scope": [
+      "game/bellwater/rel"
+    ],
+    "proof": "Sanitized report contains no identifiers",
+    "phase": 5
+  },
+  {
+    "id": "REL04",
+    "group": "Operations",
+    "title": "Prepare owner release decision",
+    "needs": [
+      "REL03",
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q08",
+      "Q09",
+      "Q10",
+      "Q11",
+      "Q12"
+    ],
+    "scope": [
+      "game/bellwater/rel"
+    ],
+    "proof": "Record open risks without publishing",
+    "phase": 5
+  },
+  {
+    "id": "C01",
+    "group": "Campaign",
+    "title": "The wrong shore · Grow a sunroot and feed the crew",
+    "needs": [
+      "ARC01",
+      "FAR03"
+    ],
+    "scope": [
+      "game/story/C01"
+    ],
+    "proof": "Bring two shore pears. Exercise both routes, skip and reload for one award of Hand bench and ferry bed",
+    "phase": 2
+  },
+  {
+    "id": "C02",
+    "group": "Campaign",
+    "title": "A bell below the mud · Trace three tide marks and make a reed line",
+    "needs": [
+      "C01",
+      "ARC02",
+      "TIN01"
+    ],
+    "scope": [
+      "game/story/C02"
+    ],
+    "proof": "Interview Yori and draw the high water from his window. Exercise both routes, skip and reload for one award of Open Reed Yard, license T1",
+    "phase": 2
+  },
+  {
+    "id": "C03",
+    "group": "Campaign",
+    "title": "The bees go east · Link three flowering plots for two dawns",
+    "needs": [
+      "C02",
+      "ARC02",
+      "WOD02"
+    ],
+    "scope": [
+      "game/story/C03"
+    ],
+    "proof": "Deliver three nursery boxes from Lio. Exercise both routes, skip and reload for one award of Crown Orchard and T2",
+    "phase": 2
+  },
+  {
+    "id": "C04",
+    "group": "Campaign",
+    "title": "Every house gets a cup · Demonstrate a split flow through two plots",
+    "needs": [
+      "C03",
+      "ARC02",
+      "TIN02"
+    ],
+    "scope": [
+      "game/story/C04"
+    ],
+    "proof": "Work two pump shifts with Fen. Exercise both routes, skip and reload for one award of Split Mill and T3",
+    "phase": 2
+  },
+  {
+    "id": "C05",
+    "group": "Campaign",
+    "title": "Winter ferryman · Fire two blue tiles and mark the old route",
+    "needs": [
+      "C04",
+      "ARC02",
+      "DIG01"
+    ],
+    "scope": [
+      "game/story/C05"
+    ],
+    "proof": "Copy six rubbings from the sheltered gallery. Exercise both routes, skip and reload for one award of Understeps lift and T4",
+    "phase": 3
+  },
+  {
+    "id": "C06",
+    "group": "Campaign",
+    "title": "The orchard at sea · Graft a scion and return its hull",
+    "needs": [
+      "C05",
+      "ARC02",
+      "SEA01"
+    ],
+    "scope": [
+      "game/story/C06"
+    ],
+    "proof": "Build three storm baskets with Orris. Exercise both routes, skip and reload for one award of Drift flotilla and T5",
+    "phase": 3
+  },
+  {
+    "id": "C07",
+    "group": "Campaign",
+    "title": "The names on the keel · Match six household seals to the ferry manifest",
+    "needs": [
+      "C06",
+      "ARC02",
+      "MUSM01"
+    ],
+    "scope": [
+      "game/story/C07"
+    ],
+    "proof": "Host three story suppers. Exercise both routes, skip and reload for one award of Map room and T6",
+    "phase": 3
+  },
+  {
+    "id": "C08",
+    "group": "Campaign",
+    "title": "Black rain in daylight · Calm the quarry lanterns and sample three beds",
+    "needs": [
+      "C07",
+      "ARC02",
+      "BAT02"
+    ],
+    "scope": [
+      "game/story/C08"
+    ],
+    "proof": "Join two guided clay dives and filter the runoff. Exercise both routes, skip and reload for one award of Blue Cut and T7",
+    "phase": 3
+  },
+  {
+    "id": "C09",
+    "group": "Campaign",
+    "title": "The drowned footpath · Survey four doorstones by punt",
+    "needs": [
+      "C08",
+      "ARC02",
+      "SEA02"
+    ],
+    "scope": [
+      "game/story/C09"
+    ],
+    "proof": "Borrow Ada’s tactile charts and match four stones. Exercise both routes, skip and reload for one award of Salt Steps and T8",
+    "phase": 3
+  },
+  {
+    "id": "C10",
+    "group": "Campaign",
+    "title": "The price of a shore · Draft a water rota and test it for three dawns",
+    "needs": [
+      "C09",
+      "ARC02",
+      "TIN03"
+    ],
+    "scope": [
+      "game/story/C10"
+    ],
+    "proof": "Run a public tea kitchen through three shifts. Exercise both routes, skip and reload for one award of Weir assembly and T9",
+    "phase": 4
+  },
+  {
+    "id": "C11",
+    "group": "Campaign",
+    "title": "A choir of gates · Balance three reservoirs during rehearsal",
+    "needs": [
+      "C10",
+      "ARC02",
+      "MUS02"
+    ],
+    "scope": [
+      "game/story/C11"
+    ],
+    "proof": "Seat three trained neighbors at hand cranks. Exercise both routes, skip and reload for one award of Shared bell tower and T10",
+    "phase": 4
+  },
+  {
+    "id": "C12",
+    "group": "Campaign",
+    "title": "Landing Nine · Ratify a mooring commons or a traveling harbor",
+    "needs": [
+      "C11",
+      "ARC02",
+      "TIN04"
+    ],
+    "scope": [
+      "game/story/C12"
+    ],
+    "proof": "Abstain to keep the seasonal rotation. Exercise both routes, skip and reload for one award of T11, playable epilogue and new routes",
+    "phase": 4
+  },
+  {
+    "id": "N01",
+    "group": "Cast",
+    "title": "Nell · Fix the silent alarm without waking her father",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N01"
+    ],
+    "proof": "Stage Gate to Bench detour. Verify A padded practice bell after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN01",
+    "group": "Portraits",
+    "title": "Nell · Lock keeper portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N01"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Lock keeper in silhouette and check the Gate action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N02",
+    "group": "Cast",
+    "title": "Yori · Reconstruct a crossing from a window",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N02"
+    ],
+    "proof": "Stage Pier to Gallery detour. Verify An accessible chart after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN02",
+    "group": "Portraits",
+    "title": "Yori · Retired pilot portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N02"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Retired pilot in silhouette and check the Pier action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N03",
+    "group": "Cast",
+    "title": "Lio · Coax bees past the walls",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N03"
+    ],
+    "proof": "Stage Nursery to Mill detour. Verify Public graft shelf after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN03",
+    "group": "Portraits",
+    "title": "Lio · Orchardist portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N03"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Orchardist in silhouette and check the Nursery action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N04",
+    "group": "Cast",
+    "title": "Fen · Demonstrate a crank a child can turn",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N04"
+    ],
+    "proof": "Stage Gate to Mill detour. Verify Low handle at every gate after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN04",
+    "group": "Portraits",
+    "title": "Fen · Pump engineer portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N04"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Pump engineer in silhouette and check the Gate action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N05",
+    "group": "Cast",
+    "title": "Orris · Return a basket after three owners",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N05"
+    ],
+    "proof": "Stage Reeds to Bench detour. Verify Loan rack on the quay after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN05",
+    "group": "Portraits",
+    "title": "Orris · Basket maker portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N05"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Basket maker in silhouette and check the Reeds action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N06",
+    "group": "Cast",
+    "title": "Ada · Map the broken path without sight",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N06"
+    ],
+    "proof": "Stage Chartroom to Gallery detour. Verify Raised shoreline map after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN06",
+    "group": "Portraits",
+    "title": "Ada · Cartographer portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N06"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Cartographer in silhouette and check the Chartroom action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N07",
+    "group": "Cast",
+    "title": "Seli · Bake through a fuel shortage",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N07"
+    ],
+    "proof": "Stage Oven to Oven detour. Verify Communal oven queue after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN07",
+    "group": "Portraits",
+    "title": "Seli · Baker portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N07"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Baker in silhouette and check the Oven action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N08",
+    "group": "Cast",
+    "title": "Pip · Find the parcel that rattles",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N08"
+    ],
+    "proof": "Stage School to Gallery detour. Verify A school postbox after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN08",
+    "group": "Portraits",
+    "title": "Pip · Child courier portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N08"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Child courier in silhouette and check the School action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N09",
+    "group": "Cast",
+    "title": "Uma · Recover a missing flock by bell pitch",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N09"
+    ],
+    "proof": "Stage Pasture to Barn detour. Verify Patterned collars after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN09",
+    "group": "Portraits",
+    "title": "Uma · Goatherd portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N09"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Goatherd in silhouette and check the Pasture action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N10",
+    "group": "Cast",
+    "title": "Ivo · Glaze the cracked memory tiles",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N10"
+    ],
+    "proof": "Stage Kiln to Gallery detour. Verify Blue stair mosaic after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN10",
+    "group": "Portraits",
+    "title": "Ivo · Ceramicist portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N10"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Ceramicist in silhouette and check the Kiln action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N11",
+    "group": "Cast",
+    "title": "Briar · Observe a moth without netting it",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N11"
+    ],
+    "proof": "Stage Reeds to School detour. Verify Night observation blinds after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN11",
+    "group": "Portraits",
+    "title": "Briar · Field naturalist portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N11"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Field naturalist in silhouette and check the Reeds action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N12",
+    "group": "Cast",
+    "title": "Mako · Make a river supper without fish",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N12"
+    ],
+    "proof": "Stage Pier to Oven detour. Verify Vegetable tasting menu after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN12",
+    "group": "Portraits",
+    "title": "Mako · Fish cook portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N12"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Fish cook in silhouette and check the Pier action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N13",
+    "group": "Cast",
+    "title": "Etta · Read a forbidden lease aloud",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N13"
+    ],
+    "proof": "Stage Hall to Hall detour. Verify Open archive drawer after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN13",
+    "group": "Portraits",
+    "title": "Etta · Council clerk portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N13"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Council clerk in silhouette and check the Hall action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N14",
+    "group": "Cast",
+    "title": "Juniper · Tune a bell for people who feel it",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N14"
+    ],
+    "proof": "Stage Tower to Bench detour. Verify Vibrating rail after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN14",
+    "group": "Portraits",
+    "title": "Juniper · Bell tuner portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N14"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Bell tuner in silhouette and check the Tower action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N15",
+    "group": "Cast",
+    "title": "Tao · Build a retreat room on every floor",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N15"
+    ],
+    "proof": "Stage Lift to Clinic detour. Verify Lit refuge flags after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN15",
+    "group": "Portraits",
+    "title": "Tao · Quarry medic portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N15"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Quarry medic in silhouette and check the Lift action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N16",
+    "group": "Cast",
+    "title": "Cress · Root a tree in a moving garden",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N16"
+    ],
+    "proof": "Stage Garden to Chartroom detour. Verify A floating nursery after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN16",
+    "group": "Portraits",
+    "title": "Cress · Gardener afloat portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N16"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Gardener afloat in silhouette and check the Garden action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N17",
+    "group": "Cast",
+    "title": "Len · Light the safe way through fog",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N17"
+    ],
+    "proof": "Stage Pier to Barn detour. Verify Reflector posts after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN17",
+    "group": "Portraits",
+    "title": "Len · Chandler portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N17"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Chandler in silhouette and check the Pier action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N18",
+    "group": "Cast",
+    "title": "Rose · Sew a banner from nine repairs",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N18"
+    ],
+    "proof": "Stage Loom to Loom detour. Verify Patchwork festival awning after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN18",
+    "group": "Portraits",
+    "title": "Rose · Weaver portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N18"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Weaver in silhouette and check the Loom action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N19",
+    "group": "Cast",
+    "title": "Miri · Gather names for a blank register",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N19"
+    ],
+    "proof": "Stage School to Gallery detour. Verify Street-name lessons after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN19",
+    "group": "Portraits",
+    "title": "Miri · Teacher portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N19"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Teacher in silhouette and check the School action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N20",
+    "group": "Cast",
+    "title": "Vale · Build a harmless racing wheel",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N20"
+    ],
+    "proof": "Stage School to Mill detour. Verify Canal wheel races after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN20",
+    "group": "Portraits",
+    "title": "Vale · Young apprentice portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N20"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Young apprentice in silhouette and check the School action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N21",
+    "group": "Cast",
+    "title": "Ansel · Give the fleet custody of its songs",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N21"
+    ],
+    "proof": "Stage Gallery to Hall detour. Verify Listening table after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN21",
+    "group": "Portraits",
+    "title": "Ansel · Archivist portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N21"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Archivist in silhouette and check the Gallery action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N22",
+    "group": "Cast",
+    "title": "Tess · Decide who steers through winter",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N22"
+    ],
+    "proof": "Stage Pier to Chartroom detour. Verify Rotating pilot board after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN22",
+    "group": "Portraits",
+    "title": "Tess · Ferry captain portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N22"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Ferry captain in silhouette and check the Pier action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N23",
+    "group": "Cast",
+    "title": "Hollis · Barter down a debt with labor",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N23"
+    ],
+    "proof": "Stage Square to Hall detour. Verify Community voucher desk after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN23",
+    "group": "Portraits",
+    "title": "Hollis · Market broker portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N23"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Market broker in silhouette and check the Square action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "N24",
+    "group": "Cast",
+    "title": "Sol · Invite the fourth bell into a duet",
+    "needs": [
+      "NPC02",
+      "BND01"
+    ],
+    "scope": [
+      "game/cast/N24"
+    ],
+    "proof": "Stage Tower to Oven detour. Verify Evening pier concerts after refusal and return.",
+    "phase": 2
+  },
+  {
+    "id": "ARTN24",
+    "group": "Portraits",
+    "title": "Sol · Reed musician portrait, coat and work cycle",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/portraits/N24"
+    ],
+    "proof": "Four facing sheets, six expressions. Read Reed musician in silhouette and check the Tower action at native size.",
+    "phase": 2
+  },
+  {
+    "id": "T0",
+    "group": "Tiers",
+    "title": "Palm bench · rope, mulch, soup, stake",
+    "needs": [
+      "C01",
+      "CRA02"
+    ],
+    "scope": [
+      "game/tiers/T0"
+    ],
+    "proof": "Before license try Borrow any starter tool. After Feed the boat crew verify all four recipes, queued cancellation and reconnect.",
+    "phase": 2
+  },
+  {
+    "id": "T1",
+    "group": "Tiers",
+    "title": "Plaiting rack · basket, trap, filter, tea",
+    "needs": [
+      "C02",
+      "CRA02"
+    ],
+    "scope": [
+      "game/tiers/T1"
+    ],
+    "proof": "Before license try Hand basket from quay. After Knot a line with Nell verify all four recipes, queued cancellation and reconnect.",
+    "phase": 2
+  },
+  {
+    "id": "T2",
+    "group": "Tiers",
+    "title": "Wax table · wrap, hive, jam, torch",
+    "needs": [
+      "C03",
+      "CRA02"
+    ],
+    "scope": [
+      "game/tiers/T2"
+    ],
+    "proof": "Before license try Nursery adopts scions. After Seal a graft with Lio verify all four recipes, queued cancellation and reconnect.",
+    "phase": 2
+  },
+  {
+    "id": "T3",
+    "group": "Tiers",
+    "title": "Splitter · tile, fork, cistern, spray",
+    "needs": [
+      "C04",
+      "CRA02"
+    ],
+    "scope": [
+      "game/tiers/T3"
+    ],
+    "proof": "Before license try Hand water every bed. After Run a pump shift verify all four recipes, queued cancellation and reconnect.",
+    "phase": 2
+  },
+  {
+    "id": "T4",
+    "group": "Tiers",
+    "title": "Blue kiln · glass, cloche, brick, ink",
+    "needs": [
+      "C05",
+      "CRA02"
+    ],
+    "scope": [
+      "game/tiers/T4"
+    ],
+    "proof": "Before license try Gallery loan kiln. After Fire a test shard verify all four recipes, queued cancellation and reconnect.",
+    "phase": 3
+  },
+  {
+    "id": "T5",
+    "group": "Tiers",
+    "title": "Raft bench · float, punt, coolbox, net",
+    "needs": [
+      "C06",
+      "CRA02"
+    ],
+    "scope": [
+      "game/tiers/T5"
+    ],
+    "proof": "Before license try Fleet ferry service. After Float a storm basket verify all four recipes, queued cancellation and reconnect.",
+    "phase": 3
+  },
+  {
+    "id": "T6",
+    "group": "Tiers",
+    "title": "Chart press · chart, stamp, lens, atlas",
+    "needs": [
+      "C07",
+      "CRA02"
+    ],
+    "scope": [
+      "game/tiers/T6"
+    ],
+    "proof": "Before license try Public map overlay. After Index two names verify all four recipes, queued cancellation and reconnect.",
+    "phase": 3
+  },
+  {
+    "id": "T7",
+    "group": "Tiers",
+    "title": "Tide lathe · gear, pump, shield, lure",
+    "needs": [
+      "C08",
+      "CRA02"
+    ],
+    "scope": [
+      "game/tiers/T7"
+    ],
+    "proof": "Before license try Guided dive. After Purge a sample jar verify all four recipes, queued cancellation and reconnect.",
+    "phase": 3
+  },
+  {
+    "id": "T8",
+    "group": "Tiers",
+    "title": "Salt loom · sail, curtain, wick, awning",
+    "needs": [
+      "C09",
+      "CRA02"
+    ],
+    "scope": [
+      "game/tiers/T8"
+    ],
+    "proof": "Before license try Sheltered landing. After Weave a chart edge verify all four recipes, queued cancellation and reconnect.",
+    "phase": 3
+  },
+  {
+    "id": "T9",
+    "group": "Tiers",
+    "title": "Flow desk · timer, valve, gauge, buffer",
+    "needs": [
+      "C10",
+      "CRA02"
+    ],
+    "scope": [
+      "game/tiers/T9"
+    ],
+    "proof": "Before license try Manual gate rota. After Record three allocations verify all four recipes, queued cancellation and reconnect.",
+    "phase": 4
+  },
+  {
+    "id": "T10",
+    "group": "Tiers",
+    "title": "Carillon · chime, relay, rail, beacon",
+    "needs": [
+      "C11",
+      "CRA02"
+    ],
+    "scope": [
+      "game/tiers/T10"
+    ],
+    "proof": "Before license try Visual flood posts. After Conduct a quiet rehearsal verify all four recipes, queued cancellation and reconnect.",
+    "phase": 4
+  },
+  {
+    "id": "T11",
+    "group": "Tiers",
+    "title": "Harbor works · dock, mooring, archive, keel",
+    "needs": [
+      "C12",
+      "CRA02"
+    ],
+    "scope": [
+      "game/tiers/T11"
+    ],
+    "proof": "Before license try Free seasonal tow. After Welcome a household verify all four recipes, queued cancellation and reconnect.",
+    "phase": 4
+  },
+  {
+    "id": "V01",
+    "group": "Calendar events",
+    "title": "First Thread · Knot a length onto the ferry line",
+    "needs": [
+      "EVT02"
+    ],
+    "scope": [
+      "game/events/V01"
+    ],
+    "proof": "Tie at home on day 6. Check second year and Flags show the first year's contributors",
+    "phase": 3
+  },
+  {
+    "id": "V02",
+    "group": "Calendar events",
+    "title": "Bloom Census · Count insects in pairs",
+    "needs": [
+      "EVT02"
+    ],
+    "scope": [
+      "game/events/V02"
+    ],
+    "proof": "Window observation on day 19. Check second year and Uncounted corners get wild beds",
+    "phase": 3
+  },
+  {
+    "id": "V03",
+    "group": "Calendar events",
+    "title": "Long Table · Supply three colors of food",
+    "needs": [
+      "EVT02"
+    ],
+    "scope": [
+      "game/events/V03"
+    ],
+    "proof": "Covered oven on day 32. Check second year and A menu remains posted",
+    "phase": 3
+  },
+  {
+    "id": "V04",
+    "group": "Calendar events",
+    "title": "Sunwheel Regatta · Build miniature water wheels",
+    "needs": [
+      "EVT02"
+    ],
+    "scope": [
+      "game/events/V04"
+    ],
+    "proof": "Indoor flume on day 45. Check second year and Winner designs crest",
+    "phase": 3
+  },
+  {
+    "id": "V05",
+    "group": "Calendar events",
+    "title": "Last Light Sale · Trade repaired objects by story",
+    "needs": [
+      "EVT02"
+    ],
+    "scope": [
+      "game/events/V05"
+    ],
+    "proof": "Hall stalls on day 56. Check second year and Shops exhibit repaired goods",
+    "phase": 3
+  },
+  {
+    "id": "V06",
+    "group": "Calendar events",
+    "title": "Listening Night · Follow floating seed lights in silence",
+    "needs": [
+      "EVT02"
+    ],
+    "scope": [
+      "game/events/V06"
+    ],
+    "proof": "Vibration rail on day 68. Check second year and Learn the missing alarm note",
+    "phase": 3
+  },
+  {
+    "id": "V07",
+    "group": "Calendar events",
+    "title": "Warm Roofs · Fit blankets on animal shelters",
+    "needs": [
+      "EVT02"
+    ],
+    "scope": [
+      "game/events/V07"
+    ],
+    "proof": "Sew from bed on day 80. Check second year and Awning colors persist",
+    "phase": 3
+  },
+  {
+    "id": "V08",
+    "group": "Calendar events",
+    "title": "Names in Ice · Light one window per recorded name",
+    "needs": [
+      "EVT02"
+    ],
+    "scope": [
+      "game/events/V08"
+    ],
+    "proof": "Hall lanterns on day 94. Check second year and Annual map gains a layer",
+    "phase": 3
+  },
+  {
+    "id": "W01",
+    "group": "Species",
+    "title": "glasswing bee · two adjacent blossoms",
+    "needs": [
+      "BUG01"
+    ],
+    "scope": [
+      "game/species/W01"
+    ],
+    "proof": "clover at Bud noon shows double glint. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W02",
+    "group": "Species",
+    "title": "thimble moth · dim lamps",
+    "needs": [
+      "BUG01"
+    ],
+    "scope": [
+      "game/species/W02"
+    ],
+    "proof": "aster at Russet dusk shows violet dust. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W03",
+    "group": "Species",
+    "title": "oar beetle · still water",
+    "needs": [
+      "BUG01"
+    ],
+    "scope": [
+      "game/species/W03"
+    ],
+    "proof": "wet rocks at Highsun noon shows paired ripples. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W04",
+    "group": "Species",
+    "title": "reed singer · let bank grow",
+    "needs": [
+      "BUG01"
+    ],
+    "scope": [
+      "game/species/W04"
+    ],
+    "proof": "reeds at Highsun dusk shows three chirps. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W05",
+    "group": "Species",
+    "title": "snow flea · snow patch",
+    "needs": [
+      "BUG01"
+    ],
+    "scope": [
+      "game/species/W05"
+    ],
+    "proof": "moss at Rime dawn shows dark arcs. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W06",
+    "group": "Species",
+    "title": "paper skipper · avoid harvest one day",
+    "needs": [
+      "BUG01"
+    ],
+    "scope": [
+      "game/species/W06"
+    ],
+    "proof": "flax at Bud dawn shows folded wing. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W07",
+    "group": "Species",
+    "title": "hush hare · stand still",
+    "needs": [
+      "BUG01"
+    ],
+    "scope": [
+      "game/species/W07"
+    ],
+    "proof": "hedge at all dawn shows split tracks. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W08",
+    "group": "Species",
+    "title": "dusk mink · quiet dock",
+    "needs": [
+      "BUG01"
+    ],
+    "scope": [
+      "game/species/W08"
+    ],
+    "proof": "pier at Russet dusk shows wet prints. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W09",
+    "group": "Species",
+    "title": "bell owl · leave nest",
+    "needs": [
+      "BUG01"
+    ],
+    "scope": [
+      "game/species/W09"
+    ],
+    "proof": "tower at Rime night shows low fifth. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W10",
+    "group": "Species",
+    "title": "coin rail · unbroken hedge",
+    "needs": [
+      "BUG01"
+    ],
+    "scope": [
+      "game/species/W10"
+    ],
+    "proof": "reeds at Bud noon shows reed flick. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W11",
+    "group": "Species",
+    "title": "crown newt · open bypass",
+    "needs": [
+      "BUG01"
+    ],
+    "scope": [
+      "game/species/W11"
+    ],
+    "proof": "sluice at all rain shows orange crest. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W12",
+    "group": "Species",
+    "title": "silt frog · shade pond",
+    "needs": [
+      "BUG01"
+    ],
+    "scope": [
+      "game/species/W12"
+    ],
+    "proof": "pond at Highsun dusk shows cheek pulse. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W13",
+    "group": "Species",
+    "title": "tinfin · slow drift",
+    "needs": [
+      "FIS02"
+    ],
+    "scope": [
+      "game/species/W13"
+    ],
+    "proof": "bank at all daylight shows small rings. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W14",
+    "group": "Species",
+    "title": "blue dace · short line",
+    "needs": [
+      "FIS02"
+    ],
+    "scope": [
+      "game/species/W14"
+    ],
+    "proof": "mill at Bud flood shows straight dart. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W15",
+    "group": "Species",
+    "title": "veil eel · trap",
+    "needs": [
+      "FIS02"
+    ],
+    "scope": [
+      "game/species/W15"
+    ],
+    "proof": "pier at all night shows ribbon wake. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W16",
+    "group": "Species",
+    "title": "pollen carp · petal bait",
+    "needs": [
+      "FIS02"
+    ],
+    "scope": [
+      "game/species/W16"
+    ],
+    "proof": "pond at Bud noon shows gold loop. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W17",
+    "group": "Species",
+    "title": "ember perch · pause line",
+    "needs": [
+      "FIS02"
+    ],
+    "scope": [
+      "game/species/W17"
+    ],
+    "proof": "mill at Russet ebb shows short dash. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W18",
+    "group": "Species",
+    "title": "glass skate · deep drift",
+    "needs": [
+      "FIS02"
+    ],
+    "scope": [
+      "game/species/W18"
+    ],
+    "proof": "fleet at Rime dawn shows diamond flash. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W19",
+    "group": "Species",
+    "title": "marsh loach · basket",
+    "needs": [
+      "FIS02"
+    ],
+    "scope": [
+      "game/species/W19"
+    ],
+    "proof": "yard at all rain shows mud burst. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W20",
+    "group": "Species",
+    "title": "gale pike · sturdy line",
+    "needs": [
+      "FIS02"
+    ],
+    "scope": [
+      "game/species/W20"
+    ],
+    "proof": "steps at Highsun flood shows zigzag. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W21",
+    "group": "Species",
+    "title": "moon sole · bottom float",
+    "needs": [
+      "FIS02"
+    ],
+    "scope": [
+      "game/species/W21"
+    ],
+    "proof": "steps at all night shows sand fan. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W22",
+    "group": "Species",
+    "title": "leaf ray · wide net",
+    "needs": [
+      "FIS02"
+    ],
+    "scope": [
+      "game/species/W22"
+    ],
+    "proof": "fleet at Russet noon shows leaf turn. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W23",
+    "group": "Species",
+    "title": "rime smelt · warm lure",
+    "needs": [
+      "FIS02"
+    ],
+    "scope": [
+      "game/species/W23"
+    ],
+    "proof": "pond at Rime noon shows ice knock. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "W24",
+    "group": "Species",
+    "title": "silver pilgrim · open migration lane",
+    "needs": [
+      "FIS02"
+    ],
+    "scope": [
+      "game/species/W24"
+    ],
+    "proof": "gate at all ebb shows three wakes. Prove valid and invalid hours plus accessible alternative.",
+    "phase": 2
+  },
+  {
+    "id": "P01",
+    "group": "Seeds",
+    "title": "sunroot · growth sheets and crew meal",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P01"
+    ],
+    "proof": "Check all yield after 2 watered dawns. Test one missed watering and quoted price 19.",
+    "phase": 2
+  },
+  {
+    "id": "P02",
+    "group": "Seeds",
+    "title": "cloud pea · growth sheets and trellis",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P02"
+    ],
+    "proof": "Check Bud yield after 5 watered dawns. Test one missed watering and quoted price 18.",
+    "phase": 2
+  },
+  {
+    "id": "P03",
+    "group": "Seeds",
+    "title": "green flax · growth sheets and fiber",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P03"
+    ],
+    "proof": "Check Bud yield after 4 watered dawns. Test one missed watering and quoted price 32.",
+    "phase": 2
+  },
+  {
+    "id": "P04",
+    "group": "Seeds",
+    "title": "kite clover · growth sheets and fodder",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P04"
+    ],
+    "proof": "Check Bud yield after 3 watered dawns. Test one missed watering and quoted price 7.",
+    "phase": 2
+  },
+  {
+    "id": "P05",
+    "group": "Seeds",
+    "title": "sail tulip · growth sheets and dye",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P05"
+    ],
+    "proof": "Check Bud yield after 7 watered dawns. Test one missed watering and quoted price 90.",
+    "phase": 2
+  },
+  {
+    "id": "P06",
+    "group": "Seeds",
+    "title": "pearl leek · growth sheets and broth",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P06"
+    ],
+    "proof": "Check Bud yield after 5 watered dawns. Test one missed watering and quoted price 45.",
+    "phase": 2
+  },
+  {
+    "id": "P07",
+    "group": "Seeds",
+    "title": "bell melon · growth sheets and cooler",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P07"
+    ],
+    "proof": "Check Highsun yield after 9 watered dawns. Test one missed watering and quoted price 145.",
+    "phase": 2
+  },
+  {
+    "id": "P08",
+    "group": "Seeds",
+    "title": "sun fennel · growth sheets and fish spice",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P08"
+    ],
+    "proof": "Check Highsun yield after 5 watered dawns. Test one missed watering and quoted price 15.",
+    "phase": 2
+  },
+  {
+    "id": "P09",
+    "group": "Seeds",
+    "title": "fire millet · growth sheets and seed cake",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P09"
+    ],
+    "proof": "Check Highsun yield after 5 watered dawns. Test one missed watering and quoted price 52.",
+    "phase": 2
+  },
+  {
+    "id": "P10",
+    "group": "Seeds",
+    "title": "brass bean · growth sheets and braise",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P10"
+    ],
+    "proof": "Check Highsun yield after 7 watered dawns. Test one missed watering and quoted price 17.",
+    "phase": 2
+  },
+  {
+    "id": "P11",
+    "group": "Seeds",
+    "title": "ink berry · growth sheets and charts",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P11"
+    ],
+    "proof": "Check Highsun yield after 6 watered dawns. Test one missed watering and quoted price 26.",
+    "phase": 2
+  },
+  {
+    "id": "P12",
+    "group": "Seeds",
+    "title": "paddle squash · growth sheets and winter stock",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P12"
+    ],
+    "proof": "Check Russet yield after 8 watered dawns. Test one missed watering and quoted price 137.",
+    "phase": 2
+  },
+  {
+    "id": "P13",
+    "group": "Seeds",
+    "title": "copper beet · growth sheets and syrup",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P13"
+    ],
+    "proof": "Check Russet yield after 4 watered dawns. Test one missed watering and quoted price 38.",
+    "phase": 2
+  },
+  {
+    "id": "P14",
+    "group": "Seeds",
+    "title": "wax gourd · growth sheets and varnish",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P14"
+    ],
+    "proof": "Check Russet yield after 6 watered dawns. Test one missed watering and quoted price 82.",
+    "phase": 2
+  },
+  {
+    "id": "P15",
+    "group": "Seeds",
+    "title": "crow rye · growth sheets and flour",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P15"
+    ],
+    "proof": "Check Russet yield after 5 watered dawns. Test one missed watering and quoted price 55.",
+    "phase": 2
+  },
+  {
+    "id": "P16",
+    "group": "Seeds",
+    "title": "lantern aster · growth sheets and lamps",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P16"
+    ],
+    "proof": "Check Russet yield after 7 watered dawns. Test one missed watering and quoted price 40.",
+    "phase": 2
+  },
+  {
+    "id": "P17",
+    "group": "Seeds",
+    "title": "ice mint · growth sheets and tea",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P17"
+    ],
+    "proof": "Check Rime yield after 4 watered dawns. Test one missed watering and quoted price 10.",
+    "phase": 2
+  },
+  {
+    "id": "P18",
+    "group": "Seeds",
+    "title": "chalk radish · growth sheets and pickle",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P18"
+    ],
+    "proof": "Check Rime yield after 5 watered dawns. Test one missed watering and quoted price 58.",
+    "phase": 2
+  },
+  {
+    "id": "P19",
+    "group": "Seeds",
+    "title": "snow kale · growth sheets and supper",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P19"
+    ],
+    "proof": "Check Rime yield after 6 watered dawns. Test one missed watering and quoted price 24.",
+    "phase": 2
+  },
+  {
+    "id": "P20",
+    "group": "Seeds",
+    "title": "window garlic · growth sheets and stew",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P20"
+    ],
+    "proof": "Check Rime yield after 8 watered dawns. Test one missed watering and quoted price 112.",
+    "phase": 2
+  },
+  {
+    "id": "P21",
+    "group": "Seeds",
+    "title": "star moss · growth sheets and compost",
+    "needs": [
+      "FAR03"
+    ],
+    "scope": [
+      "game/crops/P21"
+    ],
+    "proof": "Check Rime yield after 5 watered dawns. Test one missed watering and quoted price 47.",
+    "phase": 2
+  },
+  {
+    "id": "P22",
+    "group": "Seeds",
+    "title": "quay pear · growth sheets and juice",
+    "needs": [
+      "WOD01"
+    ],
+    "scope": [
+      "game/crops/P22"
+    ],
+    "proof": "Check tree yield after 14 watered dawns. Test one missed watering and quoted price 40.",
+    "phase": 2
+  },
+  {
+    "id": "P23",
+    "group": "Seeds",
+    "title": "sour apple · growth sheets and jam",
+    "needs": [
+      "WOD01"
+    ],
+    "scope": [
+      "game/crops/P23"
+    ],
+    "proof": "Check tree yield after 18 watered dawns. Test one missed watering and quoted price 60.",
+    "phase": 2
+  },
+  {
+    "id": "P24",
+    "group": "Seeds",
+    "title": "mast plum · growth sheets and pickle",
+    "needs": [
+      "WOD01"
+    ],
+    "scope": [
+      "game/crops/P24"
+    ],
+    "proof": "Check tree yield after 20 watered dawns. Test one missed watering and quoted price 85.",
+    "phase": 2
+  },
+  {
+    "id": "D1A",
+    "group": "District art",
+    "title": "Bank · Draw terraced farm, pole ferry, reed bundles",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/districts/Bank/A"
+    ],
+    "proof": "Test four season palettes, roofs, night contrast and character scale",
+    "phase": 2
+  },
+  {
+    "id": "D1B",
+    "group": "District sound",
+    "title": "Bank · Compose Bank music and foreground loops",
+    "needs": [
+      "MUS01"
+    ],
+    "scope": [
+      "game/districts/Bank/B"
+    ],
+    "proof": "Review isolated stems, caption list and silent path at Bank",
+    "phase": 2
+  },
+  {
+    "id": "D1C",
+    "group": "District routes",
+    "title": "Bank · Wire Bank gates, interiors and service anchors",
+    "needs": [
+      "MAP02"
+    ],
+    "scope": [
+      "game/districts/Bank/C"
+    ],
+    "proof": "Walk every service at storm and festival, verify escape to Bank",
+    "phase": 2
+  },
+  {
+    "id": "D2A",
+    "group": "District art",
+    "title": "Square · Draw awnings, cobbles, rain stalls",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/districts/Square/A"
+    ],
+    "proof": "Test four season palettes, roofs, night contrast and character scale",
+    "phase": 2
+  },
+  {
+    "id": "D2B",
+    "group": "District sound",
+    "title": "Square · Compose Square music and foreground loops",
+    "needs": [
+      "MUS01"
+    ],
+    "scope": [
+      "game/districts/Square/B"
+    ],
+    "proof": "Review isolated stems, caption list and silent path at Square",
+    "phase": 2
+  },
+  {
+    "id": "D2C",
+    "group": "District routes",
+    "title": "Square · Wire Square gates, interiors and service anchors",
+    "needs": [
+      "MAP02"
+    ],
+    "scope": [
+      "game/districts/Square/C"
+    ],
+    "proof": "Walk every service at storm and festival, verify escape to Bank",
+    "phase": 2
+  },
+  {
+    "id": "D3A",
+    "group": "District art",
+    "title": "Yard · Draw basket works, dragonflies and rafts",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/districts/Yard/A"
+    ],
+    "proof": "Test four season palettes, roofs, night contrast and character scale",
+    "phase": 2
+  },
+  {
+    "id": "D3B",
+    "group": "District sound",
+    "title": "Yard · Compose Yard music and foreground loops",
+    "needs": [
+      "MUS01"
+    ],
+    "scope": [
+      "game/districts/Yard/B"
+    ],
+    "proof": "Review isolated stems, caption list and silent path at Yard",
+    "phase": 2
+  },
+  {
+    "id": "D3C",
+    "group": "District routes",
+    "title": "Yard · Wire Yard gates, interiors and service anchors",
+    "needs": [
+      "MAP02"
+    ],
+    "scope": [
+      "game/districts/Yard/C"
+    ],
+    "proof": "Walk every service at storm and festival, verify escape to Bank",
+    "phase": 2
+  },
+  {
+    "id": "D4A",
+    "group": "District art",
+    "title": "Crown · Draw grafted pears and flower walls",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/districts/Crown/A"
+    ],
+    "proof": "Test four season palettes, roofs, night contrast and character scale",
+    "phase": 2
+  },
+  {
+    "id": "D4B",
+    "group": "District sound",
+    "title": "Crown · Compose Crown music and foreground loops",
+    "needs": [
+      "MUS01"
+    ],
+    "scope": [
+      "game/districts/Crown/B"
+    ],
+    "proof": "Review isolated stems, caption list and silent path at Crown",
+    "phase": 2
+  },
+  {
+    "id": "D4C",
+    "group": "District routes",
+    "title": "Crown · Wire Crown gates, interiors and service anchors",
+    "needs": [
+      "MAP02"
+    ],
+    "scope": [
+      "game/districts/Crown/C"
+    ],
+    "proof": "Walk every service at storm and festival, verify escape to Bank",
+    "phase": 2
+  },
+  {
+    "id": "D5A",
+    "group": "District art",
+    "title": "Mill · Draw overshot wheel and split waterfalls",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/districts/Mill/A"
+    ],
+    "proof": "Test four season palettes, roofs, night contrast and character scale",
+    "phase": 2
+  },
+  {
+    "id": "D5B",
+    "group": "District sound",
+    "title": "Mill · Compose Mill music and foreground loops",
+    "needs": [
+      "MUS01"
+    ],
+    "scope": [
+      "game/districts/Mill/B"
+    ],
+    "proof": "Review isolated stems, caption list and silent path at Mill",
+    "phase": 2
+  },
+  {
+    "id": "D5C",
+    "group": "District routes",
+    "title": "Mill · Wire Mill gates, interiors and service anchors",
+    "needs": [
+      "MAP02"
+    ],
+    "scope": [
+      "game/districts/Mill/C"
+    ],
+    "proof": "Walk every service at storm and festival, verify escape to Bank",
+    "phase": 2
+  },
+  {
+    "id": "D6A",
+    "group": "District art",
+    "title": "Cut · Draw cobalt clay, quarry lift, lantern refuge",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/districts/Cut/A"
+    ],
+    "proof": "Test four season palettes, roofs, night contrast and character scale",
+    "phase": 3
+  },
+  {
+    "id": "D6B",
+    "group": "District sound",
+    "title": "Cut · Compose Cut music and foreground loops",
+    "needs": [
+      "MUS01"
+    ],
+    "scope": [
+      "game/districts/Cut/B"
+    ],
+    "proof": "Review isolated stems, caption list and silent path at Cut",
+    "phase": 3
+  },
+  {
+    "id": "D6C",
+    "group": "District routes",
+    "title": "Cut · Wire Cut gates, interiors and service anchors",
+    "needs": [
+      "MAP02"
+    ],
+    "scope": [
+      "game/districts/Cut/C"
+    ],
+    "proof": "Walk every service at storm and festival, verify escape to Bank",
+    "phase": 3
+  },
+  {
+    "id": "D7A",
+    "group": "District art",
+    "title": "Fleet · Draw linked barrel gardens and sail school",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/districts/Fleet/A"
+    ],
+    "proof": "Test four season palettes, roofs, night contrast and character scale",
+    "phase": 3
+  },
+  {
+    "id": "D7B",
+    "group": "District sound",
+    "title": "Fleet · Compose Fleet music and foreground loops",
+    "needs": [
+      "MUS01"
+    ],
+    "scope": [
+      "game/districts/Fleet/B"
+    ],
+    "proof": "Review isolated stems, caption list and silent path at Fleet",
+    "phase": 3
+  },
+  {
+    "id": "D7C",
+    "group": "District routes",
+    "title": "Fleet · Wire Fleet gates, interiors and service anchors",
+    "needs": [
+      "MAP02"
+    ],
+    "scope": [
+      "game/districts/Fleet/C"
+    ],
+    "proof": "Walk every service at storm and festival, verify escape to Bank",
+    "phase": 3
+  },
+  {
+    "id": "D8A",
+    "group": "District art",
+    "title": "Steps · Draw salt pans and a tide-washed tower",
+    "needs": [
+      "PIX02"
+    ],
+    "scope": [
+      "game/districts/Steps/A"
+    ],
+    "proof": "Test four season palettes, roofs, night contrast and character scale",
+    "phase": 3
+  },
+  {
+    "id": "D8B",
+    "group": "District sound",
+    "title": "Steps · Compose Steps music and foreground loops",
+    "needs": [
+      "MUS01"
+    ],
+    "scope": [
+      "game/districts/Steps/B"
+    ],
+    "proof": "Review isolated stems, caption list and silent path at Steps",
+    "phase": 3
+  },
+  {
+    "id": "D8C",
+    "group": "District routes",
+    "title": "Steps · Wire Steps gates, interiors and service anchors",
+    "needs": [
+      "MAP02"
+    ],
+    "scope": [
+      "game/districts/Steps/C"
+    ],
+    "proof": "Walk every service at storm and festival, verify escape to Bank",
+    "phase": 3
+  },
+  {
+    "id": "Q01",
+    "group": "Acceptance",
+    "title": "Clock soak",
+    "needs": [
+      "DAY04",
+      "SAV03",
+      "QA01"
+    ],
+    "scope": [
+      "evidence/Q01"
+    ],
+    "proof": "Compare 800 dawn hashes with and without randomized reloads",
+    "phase": 4
+  },
+  {
+    "id": "Q02",
+    "group": "Acceptance",
+    "title": "Single farmer",
+    "needs": [
+      "C01",
+      "QA01"
+    ],
+    "scope": [
+      "evidence/Q02"
+    ],
+    "proof": "Blind sow-to-first-ferry in 15 minutes, no coach",
+    "phase": 4
+  },
+  {
+    "id": "Q03",
+    "group": "Acceptance",
+    "title": "Shared farm",
+    "needs": [
+      "NET03",
+      "FAR03",
+      "QA01"
+    ],
+    "scope": [
+      "evidence/Q03"
+    ],
+    "proof": "Four players race for one harvest under 250 ms latency",
+    "phase": 4
+  },
+  {
+    "id": "Q04",
+    "group": "Acceptance",
+    "title": "Offline return",
+    "needs": [
+      "NET04",
+      "ECO02",
+      "QA01"
+    ],
+    "scope": [
+      "evidence/Q04"
+    ],
+    "proof": "Recover pending trade without extra money",
+    "phase": 4
+  },
+  {
+    "id": "Q05",
+    "group": "Acceptance",
+    "title": "Starter solvency",
+    "needs": [
+      "ECO03",
+      "QA01"
+    ],
+    "scope": [
+      "evidence/Q05"
+    ],
+    "proof": "All cash spent, no seeds, recover in one day",
+    "phase": 4
+  },
+  {
+    "id": "Q06",
+    "group": "Acceptance",
+    "title": "Story routes",
+    "needs": [
+      "C12",
+      "QA01"
+    ],
+    "scope": [
+      "evidence/Q06"
+    ],
+    "proof": "Reach C12 with both proofs for every chapter and no romance",
+    "phase": 4
+  },
+  {
+    "id": "Q07",
+    "group": "Acceptance",
+    "title": "Catalog sweep",
+    "needs": [
+      "T11",
+      "QA01"
+    ],
+    "scope": [
+      "evidence/Q07"
+    ],
+    "proof": "All recipes from base materials and each gate alternate",
+    "phase": 4
+  },
+  {
+    "id": "Q08",
+    "group": "Acceptance",
+    "title": "Human long campaign",
+    "needs": [
+      "C12",
+      "END01",
+      "QA01"
+    ],
+    "scope": [
+      "evidence/Q08"
+    ],
+    "proof": "Record consenting completion hours and median idle fraction",
+    "phase": 5
+  },
+  {
+    "id": "Q09",
+    "group": "Acceptance",
+    "title": "Handheld",
+    "needs": [
+      "EVT03",
+      "PIX04",
+      "QA01"
+    ],
+    "scope": [
+      "evidence/Q09"
+    ],
+    "proof": "Profile dense market after 30 minutes on phone",
+    "phase": 5
+  },
+  {
+    "id": "Q10",
+    "group": "Acceptance",
+    "title": "Motion safety",
+    "needs": [
+      "ACC03",
+      "QA01"
+    ],
+    "scope": [
+      "evidence/Q10"
+    ],
+    "proof": "Review storm, flash and low-motion mode",
+    "phase": 5
+  },
+  {
+    "id": "Q11",
+    "group": "Acceptance",
+    "title": "Audio review",
+    "needs": [
+      "SFX04",
+      "QA01"
+    ],
+    "scope": [
+      "evidence/Q11"
+    ],
+    "proof": "Blind distinguish water, danger, ready and failed cues",
+    "phase": 5
+  },
+  {
+    "id": "Q12",
+    "group": "Acceptance",
+    "title": "Public build audit",
+    "needs": [
+      "REL03",
+      "QA01"
+    ],
+    "scope": [
+      "evidence/Q12"
+    ],
+    "proof": "Confirm redistribution rights, no private files and rollback drill",
+    "phase": 5
+  }
+]
