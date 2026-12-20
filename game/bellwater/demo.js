@@ -59,8 +59,14 @@ function show() {
 export function step(t) {
   if(!me) return;
   const pad=t.bellwater.demo;
+  if(mainCamera?.eye?.own?.at?.parent?.duet){
+    if(entry){destroy(entry);entry=null;}
+    if(pad.open){hide();pad.open=false;}
+    return;
+  }
   if(!pad.open) {
-    entry??=spawn({style:base+trim+"left:12px;top:64px;padding:7px;z-index:20;",press:{},text:"Bellwater  B"});
+    if(entry?.text?.startsWith("Bellwater")){destroy(entry);entry=null;}
+    entry??=spawn({style:base+trim+"left:14px;top:calc(env(safe-area-inset-top) + 56px);padding:6px 10px;z-index:20;font:600 12px sans-serif;border-radius:15px;border:1px solid #efca8966;background:#261729da;",press:{},text:pointer.touch?"Sunroot garden":"Sunroot garden  B"});
     if(pad.toggle.pressed || entry.press.pressed) {
       destroy(entry); entry=null; pad.open=true;
       if(state.revision===7){state=initial();pad.stage=0;}
