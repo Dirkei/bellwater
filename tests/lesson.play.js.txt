@@ -1,0 +1,18 @@
+await clock.wait(3);
+const local=()=>Array.from(having("bellwater/demo"))[0]?.bellwater.demo;
+const key=async code=>{await hand.tap(code,.2);await clock.wait(.35)};
+check("closed initially",local()?.open===false);
+await key("KeyB");
+check("opened",!!local()?.open);
+await key("KeyE");
+check("coaster key does not spend a seed",local()?.stage===0);
+for(let n=1;n<=7;n++){
+  await key("KeyG");
+  check("step "+n,local()?.stage===n);
+}
+await look("First delivery");
+await key("KeyB");
+check("returned to meadow",local()?.open===false);
+await key("KeyB");
+check("fresh practice run",local()?.stage===0&&local()?.open);
+await key("KeyB");
